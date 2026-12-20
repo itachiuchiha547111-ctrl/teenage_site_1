@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#080B14">
+  <meta name="description" content="Western menswear from three stores in Kanyakumari district. Shirts, pants, denim, shorts, track pants, belts, accessories, footwear, inner wear. Check availability on WhatsApp.">
+  <title>Teenage Casuals — Menswear Stores in Kanyakumari District</title>
+  <link rel="canonical" href="https://teenagecasuals.com/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700..800&family=Figtree:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="apple-touch-icon" href="favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Teenage Casuals — Menswear Stores in Kanyakumari District">
+  <meta property="og:description" content="Western menswear from three stores in Kanyakumari district. Check availability on WhatsApp.">
+  <meta property="og:image" content="./og.png">
+  <meta property="og:url" content="https://teenagecasuals.com/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Teenage Casuals — Menswear Stores in Kanyakumari District">
+  <meta name="twitter:description" content="Western menswear from three stores in Kanyakumari district. Check availability on WhatsApp.">
+  <meta name="twitter:image" content="./og.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ClothingStore",
+        "name": "Nagercoil",
+        "telephone": "+91 90039 22660",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Opposite to Anna Stadium, Nagercoil",
+          "addressLocality": "Nagercoil",
+          "addressRegion": "Tamil Nadu",
+          "addressCountry": "IN"
+        }
+      },
+      {
+        "@type": "ClothingStore",
+        "name": "Cherupaloor",
+        "telephone": "+91 63856 82661",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Cherupaloor, Kulasekaram",
+          "addressLocality": "Kulasekaram",
+          "addressRegion": "Tamil Nadu",
+          "addressCountry": "IN"
+        }
+      },
+      {
+        "@type": "ClothingStore",
+        "name": "Kalluthotti",
+        "telephone": "+91 63826 02660",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Kalluthotti, Marthandam",
+          "addressLocality": "Marthandam",
+          "addressRegion": "Tamil Nadu",
+          "addressCountry": "IN"
+        }
+      }
+    ]
+  }
+  </script>
+  <style>
+    /* ==========================================================================
+       DESIGN TOKENS — indigo ink hue (224) + single accent
+       ========================================================================== */
+    :root {
+      /* Neutrals — one hue */
+      --ink-950: #080B14; /* page */
+      --ink-900: #0E1220; /* raised */
+      --ink-800: #151B2E; /* inputs, hover */
+      --ink-700: #1E2640; /* hairlines */
+      --ink-500: #4A5680; /* disabled, icons */
+      --ink-300: #98A2C2; /* secondary text */
+      --ink-100: #E4E7F0; /* body text */
+      --ink-50:  #F3F4F8; /* headings */
+
+      /* Accent — gold */
+      --accent: #E0A93B;
+
+      /* Shadows — tinted with hue */
+      --shadow: 0 16px 32px -18px hsl(224 70% 3% / .8);
+      --shadow-accent: 0 10px 20px -12px hsl(40 80% 30% / .6);
+
+      /* Spacing — 4px scale */
+      --space-1: 4px;
+      --space-2: 8px;
+      --space-3: 12px;
+      --space-4: 16px;
+      --space-5: 20px;
+      --space-6: 24px;
+      --space-8: 32px;
+      --space-10: 40px;
+      --space-12: 48px;
+      --space-16: 64px;
+      --space-20: 80px;
+      --space-24: 96px;
+
+      /* Radius, border, duration set */
+      --radius: 4px;
+      --border: 1px solid var(--ink-700);
+      --duration: 160ms;
+      --ease: cubic-bezier(.2,.7,.2,1);
+
+      /* Eased gradient stops (alpha of hsl(224 55% 5%)) — ONLY for image scrims */
+      --scrim: linear-gradient(to bottom,
+        hsl(224 55% 5% / 0) 0%,
+        hsl(224 55% 5% / 0.013) 8%,
+        hsl(224 55% 5% / 0.049) 15%,
+        hsl(224 55% 5% / 0.104) 22%,
+        hsl(224 55% 5% / 0.175) 29%,
+        hsl(224 55% 5% / 0.259) 35%,
+        hsl(224 55% 5% / 0.352) 41%,
+        hsl(224 55% 5% / 0.45) 47%,
+        hsl(224 55% 5% / 0.55) 53%,
+        hsl(224 55% 5% / 0.648) 59%,
+        hsl(224 55% 5% / 0.741) 65%,
+        hsl(224 55% 5% / 0.825) 71%,
+        hsl(224 55% 5% / 0.896) 78%,
+        hsl(224 55% 5% / 0.951) 85%,
+        hsl(224 55% 5% / 0.987) 92%,
+        hsl(224 55% 5% / 1) 100%
+      );
+
+      /* Container max-width */
+      --max-width: 1200px;
+    }
+
+    /* ==========================================================================
+       RESET & BASE
+       ========================================================================== */
+    *, *::before, *::after { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+
+    body {
+      margin: 0;
+      background: var(--ink-950);
+      color: var(--ink-100);
+      font-family: "Figtree", system-ui, sans-serif;
+      font-size: 17px;
+      line-height: 1.6;
+      font-weight: 400;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    /* Typography — display: Archivo 700-800, tight tracking, line-height 1.02 */
+    h1, h2, h3, h4 {
+      margin: 0;
+      font-family: "Archivo", system-ui, sans-serif;
+      font-weight: 700;
+      line-height: 1.02;
+      letter-spacing: -0.02em;
+      color: var(--ink-50);
+      text-transform: none;
+    }
+    h1 { font-size: clamp(32px, 5vw, 56px); }
+    h2 { font-size: clamp(24px, 3.5vw, 40px); }
+    h3 { font-size: clamp(20px, 2.5vw, 28px); }
+
+    p { margin: 0 0 var(--space-4); max-width: 65ch; }
+
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; height: auto; display: block; }
+
+    /* Monospace for numbers — slashed zeros */
+    .mono, [data-mono] {
+      font-family: "JetBrains Mono", "SF Mono", monospace;
+      font-variant-numeric: slashed-zero tabular-nums;
+      font-feature-settings: "zero" 1;
+      font-weight: 500;
+    }
+
+    /* Selection */
+    ::selection { background: var(--accent); color: var(--ink-950); }
+    mark { background: var(--accent); color: var(--ink-950); }
+
+    /* Focus ring — never remove */
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    /* Buttons — single line, no wrap */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-2);
+      white-space: nowrap;
+      padding: var(--space-3) var(--space-5);
+      font-family: "Figtree", system-ui, sans-serif;
+      font-size: 16px;
+      font-weight: 500;
+      line-height: 1;
+      border: var(--border);
+      border-radius: var(--radius);
+      cursor: pointer;
+      min-height: 44px;
+      transition: transform var(--duration) var(--ease), opacity var(--duration) var(--ease);
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+    .btn--primary {
+      background: var(--accent);
+      color: var(--ink-950);
+      border-color: transparent;
+      box-shadow: var(--shadow-accent);
+    }
+    .btn--primary:hover { transform: translateY(-1px); }
+    .btn--primary:focus-visible { box-shadow: var(--shadow-accent), 0 0 0 3px var(--accent); }
+
+    .btn--secondary {
+      background: transparent;
+      color: var(--ink-100);
+      border-color: var(--ink-700);
+    }
+    .btn--secondary:hover { background: var(--ink-800); transform: translateY(-1px); }
+    .btn--secondary:focus-visible { box-shadow: 0 0 0 3px var(--accent); }
+
+    .btn--text {
+      background: transparent;
+      color: var(--ink-100);
+      border-color: transparent;
+      padding: var(--space-2) 0;
+    }
+    .btn--text:hover { color: var(--accent); }
+    .btn--text:focus-visible { box-shadow: 0 0 0 3px var(--accent); border-radius: var(--radius); }
+
+    /* Stack buttons full-width on mobile */
+    @media (max-width: 639px) {
+      .hero__actions .btn,
+      .store-entry__actions .btn,
+      .category-item__btn { width: 100%; }
+    }
+
+    /* Skip link */
+    .skip-link {
+      position: absolute;
+      top: 0;
+      left: var(--space-4);
+      padding: var(--space-2) var(--space-4);
+      background: var(--accent);
+      color: var(--ink-950);
+      font-weight: 500;
+      border-radius: var(--radius);
+      z-index: 1000;
+      transform: translateY(-100%);
+      transition: transform var(--duration) var(--ease);
+    }
+    .skip-link:focus { transform: translateY(0); }
+
+    /* Layout */
+    .container {
+      width: 100%;
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 var(--space-4);
+    }
+
+    .section { padding: var(--space-16) 0; }
+
+    /* Hairline divider */
+    .hairline { border-top: var(--border); margin: 0; }
+
+    /* ==========================================================================
+       HEADER — sticky, solid ink-950, no blur
+       ========================================================================== */
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--ink-950);
+      border-bottom: var(--border);
+    }
+    .header__inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-4);
+      height: var(--space-16);
+    }
+    .header__wordmark {
+      font-family: "Archivo", system-ui, sans-serif;
+      font-weight: 800;
+      font-size: 18px;
+      letter-spacing: -0.02em;
+      color: var(--ink-50);
+      white-space: nowrap;
+    }
+    .header__btn { flex-shrink: 0; }
+
+    /* ==========================================================================
+       HERO — min-height 100svh with 100vh fallback, left-aligned
+       ========================================================================== */
+    .hero {
+      min-height: 100vh;
+      min-height: 100svh;
+      display: grid;
+      grid-template-columns: 1fr;
+      align-content: center;
+      gap: var(--space-10);
+      padding: var(--space-12) 0;
+    }
+    .hero__content { display: grid; gap: var(--space-5); }
+    .hero__desc { color: var(--ink-300); font-size: 18px; line-height: 1.6; max-width: 55ch; }
+    .hero__tagline {
+      font-size: 14px;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      color: var(--ink-300);
+    }
+    .hero__actions { display: flex; flex-wrap: wrap; gap: var(--space-3); margin-top: var(--space-2); }
+    .hero__urgency {
+      margin-top: var(--space-2);
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--accent);
+    }
+    .hero__image {
+      aspect-ratio: 4 / 5;
+      border-radius: var(--radius);
+      overflow: hidden;
+      background: var(--ink-800);
+      position: relative;
+    }
+    .hero__image { box-shadow: var(--shadow); }
+    .hero__image img { width: 100%; height: 100%; object-fit: cover; }
+    .hero__image::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: var(--scrim);
+      pointer-events: none;
+    }
+    .hero__image-fallback {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--ink-300);
+      font-size: 14px;
+      font-weight: 500;
+      background: var(--ink-800);
+    }
+    .hero__image-fallback.hidden { display: none; }
+
+    @media (min-width: 768px) {
+      .hero {
+        grid-template-columns: 1.2fr 1fr;
+        grid-template-rows: auto 1fr;
+        align-items: start;
+      }
+      .hero__content { grid-column: 1; padding-top: var(--space-8); }
+      .hero__image {
+        grid-column: 2;
+        grid-row: 1 / 3;
+        position: sticky;
+        top: var(--space-20);
+        max-height: calc(100svh - var(--space-20));
+      }
+    }
+
+    /* ==========================================================================
+       BRANCH SELECTOR — three-option radio group
+       ========================================================================== */
+    .branch-selector {
+      display: grid;
+      gap: var(--space-2);
+      margin-top: var(--space-4);
+      padding: var(--space-4);
+      background: var(--ink-900);
+      border: var(--border);
+      border-radius: var(--radius);
+    }
+    .branch-selector__option {
+      display: flex;
+      align-items: center;
+      gap: var(--space-3);
+      padding: var(--space-3) 0;
+      cursor: pointer;
+    }
+    .branch-selector__input {
+      width: 18px;
+      height: 18px;
+      accent-color: var(--accent);
+      flex-shrink: 0;
+    }
+    .branch-selector__text { display: grid; gap: var(--space-1); }
+    .branch-selector__name { font-weight: 500; color: var(--ink-100); }
+    .branch-selector__address { font-size: 14px; font-weight: 500; color: var(--ink-300); }
+
+    /* ==========================================================================
+       CATEGORY INDEX — ruled list, single column, left-aligned
+       ========================================================================== */
+    .category-index { border-top: var(--border); }
+    .category-index__list { display: grid; gap: 0; }
+    .category-item {
+      display: grid;
+      gap: var(--space-2);
+      padding: var(--space-6) 0;
+      border-bottom: var(--border);
+    }
+    .category-item:last-child { border-bottom: none; }
+    .category-item__name {
+      font-family: "Archivo", system-ui, sans-serif;
+      font-weight: 700;
+      font-size: clamp(20px, 3vw, 28px);
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+      color: var(--ink-50);
+    }
+    .category-item__subtypes { font-size: 15px; font-weight: 500; color: var(--ink-300); line-height: 1.5; }
+    .category-item__btn { flex-shrink: 0; justify-self: start; }
+
+    /* ==========================================================================
+       LOOKS — photo grid, no cards, hidden until images confirmed
+       ========================================================================== */
+    .looks { border-top: var(--border); }
+    .looks__grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-6);
+      margin-top: var(--space-8);
+    }
+    @media (min-width: 640px) { .looks__grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (min-width: 1024px) { .looks__grid { grid-template-columns: repeat(3, 1fr); } }
+    .look-item { display: grid; gap: var(--space-2); }
+    .look-item__image {
+      aspect-ratio: 4 / 5;
+      border-radius: var(--radius);
+      overflow: hidden;
+      background: var(--ink-800);
+    }
+    .look-item__image img { width: 100%; height: 100%; object-fit: cover; transition: transform var(--duration) var(--ease); }
+    .look-item__image:hover img { transform: scale(1.03); }
+    .look-item__caption { font-size: 14px; font-weight: 500; color: var(--ink-300); text-align: left; }
+
+    /* ==========================================================================
+       STORES — three entries, hairline separated
+       ========================================================================== */
+    .stores { border-top: var(--border); }
+    .stores__list { display: grid; gap: 0; margin-top: var(--space-8); }
+    .store-entry {
+      display: grid;
+      gap: var(--space-3);
+      padding: var(--space-6) 0;
+      border-bottom: var(--border);
+    }
+    .store-entry:last-child { border-bottom: none; }
+    .store-entry__name { font-family: "Archivo", system-ui, sans-serif; font-weight: 700; font-size: 22px; color: var(--ink-50); }
+    .store-entry__address { font-size: 15px; font-weight: 500; color: var(--ink-300); line-height: 1.5; }
+    .store-entry__phone { font-size: 15px; font-weight: 500; color: var(--ink-100); }
+    .store-entry__actions { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-top: var(--space-2); }
+
+    /* ==========================================================================
+       FOOTER
+       ========================================================================== */
+    .footer {
+      border-top: var(--border);
+      padding: var(--space-8) 0;
+      color: var(--ink-300);
+      font-size: 14px;
+      font-weight: 500;
+    }
+    .footer__inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--space-4); align-items: center; }
+    .footer__credit a { color: var(--ink-300); text-decoration: underline; text-underline-offset: 2px; }
+    .footer__credit a:hover { color: var(--accent); }
+
+    /* ==========================================================================
+       UTILITIES
+       ========================================================================== */
+    .hidden { display: none !important; }
+    .sr-only {
+      position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+      overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0;
+    }
+  </style>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+
+  <!-- HEADER -->
+  <header class="header" role="banner">
+    <div class="container header__inner">
+      <span class="header__wordmark" aria-hidden="true">TEENAGE CASUALS</span>
+      <a href="" class="btn btn--primary header__btn" id="header-whatsapp" data-wa data-wa-cat="check size" target="_blank" rel="noopener">Message store</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero container" id="hero" aria-labelledby="hero-title">
+      <div class="hero__content">
+        <h1 id="hero-title">Western menswear for every occasion, from three stores in Kanyakumari district.</h1>
+        <p class="hero__desc">Shirts, pants, denim, shorts, track pants, belts, accessories, footwear and inner wear. Check your size before you make the trip.</p>
+        <p class="hero__tagline">Mens Wear | Western Dresses | Accessories</p>
+
+        <!-- Branch Selector -->
+        <fieldset class="branch-selector" aria-label="Select a store">
+          <legend class="sr-only">Select a store</legend>
+          <label class="branch-selector__option" for="store-nagercoil">
+            <input type="radio" class="branch-selector__input" name="store" value="nagercoil" id="store-nagercoil">
+            <span class="branch-selector__text">
+              <span class="branch-selector__name">Nagercoil</span>
+              <span class="branch-selector__address">Opposite to Anna Stadium, Nagercoil</span>
+            </span>
+          </label>
+          <label class="branch-selector__option" for="store-cherupaloor">
+            <input type="radio" class="branch-selector__input" name="store" value="cherupaloor" id="store-cherupaloor">
+            <span class="branch-selector__text">
+              <span class="branch-selector__name">Cherupaloor</span>
+              <span class="branch-selector__address">Cherupaloor, Kulasekaram</span>
+            </span>
+          </label>
+          <label class="branch-selector__option" for="store-kalluthotti">
+            <input type="radio" class="branch-selector__input" name="store" value="kalluthotti" id="store-kalluthotti">
+            <span class="branch-selector__text">
+              <span class="branch-selector__name">Kalluthotti Marthandam</span>
+              <span class="branch-selector__address">Kalluthotti, Marthandam</span>
+            </span>
+          </label>
+        </fieldset>
+
+        <div class="hero__actions">
+          <a href="" class="btn btn--primary" id="hero-whatsapp" data-wa data-wa-cat="check size" target="_blank" rel="noopener">Check my size on WhatsApp</a>
+          <a href="" class="btn btn--secondary" id="hero-maps" data-maps target="_blank" rel="noopener">Open in Google Maps</a>
+        </div>
+        <p class="hero__urgency">Message the store now.</p>
+      </div>
+
+      <div class="hero__image" aria-hidden="true">
+        <img id="hero-img" src="./img/hero.webp" alt="Model wearing western menswear from our stores" width="800" height="1000" fetchpriority="high" loading="eager" decoding="async">
+        <div id="hero-img-fallback" class="hero__image-fallback hidden">Store photo (4:5)</div>
+      </div>
+    </section>
+
+    <!-- CATEGORY INDEX -->
+    <section class="category-index container section" aria-labelledby="categories-title">
+      <h2 id="categories-title">Browse by category</h2>
+      <div class="category-index__list" id="category-list" role="list">
+        <!-- Populated by JS -->
+      </div>
+    </section>
+
+    <!-- LOOKS -->
+    <section class="looks container section" aria-labelledby="looks-title" id="looks-section">
+      <h2 id="looks-title">Latest looks from our stores</h2>
+      <div class="looks__grid" role="list">
+        <figure class="look-item" role="listitem">
+          <div class="look-item__image"><img src="./img/look-01.webp" alt="Model in a formal shirt and suit" width="800" height="1000" loading="lazy" decoding="async"></div>
+          <figcaption class="look-item__caption">Shirts</figcaption>
+        </figure>
+        <figure class="look-item" role="listitem">
+          <div class="look-item__image"><img src="./img/look-02.webp" alt="Model wearing light coloured trousers" width="800" height="1000" loading="lazy" decoding="async"></div>
+          <figcaption class="look-item__caption">Pants and Trousers</figcaption>
+        </figure>
+        <figure class="look-item" role="listitem">
+          <div class="look-item__image"><img src="./img/look-03.webp" alt="Denim jeans hanging in store" width="800" height="1000" loading="lazy" decoding="async"></div>
+          <figcaption class="look-item__caption">Denim and Jeans</figcaption>
+        </figure>
+        <figure class="look-item" role="listitem">
+          <div class="look-item__image"><img src="./img/look-04.webp" alt="Man jogging outdoors wearing shorts" width="800" height="1000" loading="lazy" decoding="async"></div>
+          <figcaption class="look-item__caption">Shorts</figcaption>
+        </figure>
+        <figure class="look-item" role="listitem">
+          <div class="look-item__image"><img src="./img/look-05.webp" alt="Model wearing a cap and casual outfit" width="800" height="1000" loading="lazy" decoding="async"></div>
+          <figcaption class="look-item__caption">Accessories</figcaption>
+        </figure>
+        <figure class="look-item" role="listitem">
+          <div class="look-item__image"><img src="./img/look-06.webp" alt="Sneakers" width="800" height="1000" loading="lazy" decoding="async"></div>
+          <figcaption class="look-item__caption">Footwear</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- STORES -->
+    <section class="stores container section" aria-labelledby="stores-title">
+      <h2 id="stores-title">Visit a store</h2>
+      <div class="stores__list" id="stores-list" role="list">
+        <!-- Populated by JS -->
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer__inner">
+      <p class="footer__copyright">&copy; 2026 Teenage Casuals. Marthandam, Kulasekaram, Nagercoil.</p>
+      <p class="footer__credit">Concept redesign by <a href="https://www.instagram.com/designdeck90/" id="footer-instagram" target="_blank" rel="noopener">Design Deck</a></p>
+    </div>
+  </footer>
+
+  <script>
+    // ==========================================================================
+    // STORE DATA — single source of truth
+    // ==========================================================================
+    const STORES = {
+      nagercoil: {
+        id: 'nagercoil',
+        name: 'Nagercoil',
+        address: 'Opposite to Anna Stadium, Nagercoil',
+        phone: '919003922660',
+        phoneDisplay: '+91 90039 22660',
+        mapsQuery: 'Teenage Casuals Nagercoil, Opposite to Anna Stadium, Nagercoil, Tamil Nadu',
+        instagram: 'https://www.instagram.com/designdeck90/'
+      },
+      cherupaloor: {
+        id: 'cherupaloor',
+        name: 'Cherupaloor',
+        address: 'Cherupaloor, Kulasekaram',
+        phone: '916385682661',
+        phoneDisplay: '+91 63856 82661',
+        mapsQuery: 'Teenage Casuals Cherupaloor, Cherupaloor Kulasekaram, Tamil Nadu',
+        instagram: 'https://www.instagram.com/designdeck90/'
+      },
+      kalluthotti: {
+        id: 'kalluthotti',
+        name: 'Kalluthotti Marthandam',
+        address: 'Kalluthotti, Marthandam',
+        phone: '916382602660',
+        phoneDisplay: '+91 63826 02660',
+        mapsQuery: 'Teenage Casuals Kalluthotti, Kalluthotti Marthandam, Tamil Nadu',
+        instagram: 'https://www.instagram.com/designdeck90/'
+      }
+    };
+
+    const STORE_ORDER = ['nagercoil', 'cherupaloor', 'kalluthotti'];
+
+    // WhatsApp message template — change this one string to edit all messages
+    function waMessage(storeName, category) {
+      let msg = 'Hi Teenage Casuals (' + storeName + '). I saw your website.';
+      if (category === 'check size') msg += ' I want to check my size.';
+      else if (category) msg += ' Is a ' + category + ' available?';
+      return msg;
+    }
+
+    function buildWhatsAppUrl(store, category) {
+      const msg = encodeURIComponent(waMessage(store.name, category));
+      return 'https://wa.me/' + store.phone + '?text=' + msg;
+    }
+
+    function buildMapsUrl(store) {
+      const query = encodeURIComponent(store.mapsQuery);
+      return 'https://www.google.com/maps/search/?api=1&query=' + query;
+    }
+
+    function buildCallUrl(store) {
+      return 'tel:+' + store.phone;
+    }
+
+    // Categories data
+    const CATEGORIES = [
+      { key: 'shirts', name: 'Shirts', subtypes: 'Formal Shirts, Casual Shirts, Check Shirts, Printed Shirts' },
+      { key: 'pants-trousers', name: 'Pants and Trousers', subtypes: 'Formal Trousers, Chinos, Slim Fit Pants, Cotton Pants' },
+      { key: 'denim-jeans', name: 'Denim and Jeans', subtypes: 'Skinny Fit, Straight Fit, Distressed Jeans, Denim Jackets' },
+      { key: 'shorts', name: 'Shorts', subtypes: 'Denim Shorts, Cotton Shorts, Cargo Shorts, Beach Shorts' },
+      { key: 'track-pants', name: 'Track Pants', subtypes: 'Joggers, Sweatpants, Active Track Pants, Pajama Pants' },
+      { key: 'belts', name: 'Belts', subtypes: 'Leather Belts, Formal Belts, Casual Belts, Reversible Belts' },
+      { key: 'accessories', name: 'Accessories', subtypes: 'Wallets, Perfumes, Socks, Caps and Hats' },
+      { key: 'footwear', name: 'Footwear', subtypes: 'Formal Shoes, Sneakers, Loafers, Sandals and Flip-flops' },
+      { key: 'inner-wear', name: 'Inner Wear', subtypes: 'Vests, Trunks, Briefs, Thermal Wear' }
+    ];
+
+    // ==========================================================================
+    // STATE
+    // ==========================================================================
+    let currentStoreId = 'nagercoil';
+
+    // ==========================================================================
+    // HELPERS
+    // ==========================================================================
+    function getStore(id) { return STORES[id] || STORES.nagercoil; }
+
+    // ==========================================================================
+    // PERSISTENCE — localStorage (try/catch) + URL param support
+    // ==========================================================================
+    function loadStoredChoice() {
+      try {
+        const stored = localStorage.getItem('tc-store');
+        if (stored && STORES[stored]) return stored;
+      } catch (_) {}
+      const params = new URLSearchParams(window.location.search);
+      const param = params.get('store');
+      if (param && STORES[param]) return param;
+      return 'nagercoil';
+    }
+
+    function saveChoice(id) {
+      try { localStorage.setItem('tc-store', id); } catch (_) {}
+      const url = new URL(window.location.href);
+      url.searchParams.set('store', id);
+      window.history.replaceState({}, '', url);
+    }
+
+    // ==========================================================================
+    // RENDER — update all links for current store
+    // ==========================================================================
+    function renderAll() {
+      const store = getStore(currentStoreId);
+
+      // WhatsApp links
+      document.querySelectorAll('a[data-wa]').forEach(a => {
+        const cat = a.dataset.waCat || '';
+        a.href = buildWhatsAppUrl(store, cat);
+      });
+
+      // Maps links
+      document.querySelectorAll('a[data-maps]').forEach(a => {
+        a.href = buildMapsUrl(store);
+      });
+
+      // Call links
+      document.querySelectorAll('a[data-call]').forEach(a => {
+        a.href = buildCallUrl(store);
+      });
+
+      // Footer Instagram (per-branch)
+      const ig = document.getElementById('footer-instagram');
+      if (ig) ig.href = store.instagram;
+
+      // Radio selection
+      document.querySelectorAll('input[name="store"]').forEach(input => {
+        input.checked = input.value === currentStoreId;
+      });
+    }
+
+    // ==========================================================================
+    // INITIAL RENDER — categories, stores, looks, hero image
+    // ==========================================================================
+    function initCategories() {
+      const list = document.getElementById('category-list');
+      if (!list) return;
+      list.innerHTML = CATEGORIES.map(cat => `
+        <article class="category-item" role="listitem">
+          <h3 class="category-item__name">${cat.name}</h3>
+          <p class="category-item__subtypes">${cat.subtypes}</p>
+          <a href="" class="btn btn--text category-item__btn" data-wa data-wa-cat="${cat.name}" target="_blank" rel="noopener">Ask about ${cat.name.toLowerCase()}</a>
+        </article>
+      `).join('');
+    }
+
+    function initStores() {
+      const list = document.getElementById('stores-list');
+      if (!list) return;
+      list.innerHTML = STORE_ORDER.map(id => {
+        const s = getStore(id);
+        return `
+          <article class="store-entry" role="listitem">
+            <p class="store-entry__name">${s.name}</p>
+            <p class="store-entry__address">${s.address}</p>
+            <p class="store-entry__phone mono" data-mono>${s.phoneDisplay}</p>
+            <div class="store-entry__actions">
+              <a href="" class="btn btn--primary" data-call>Call</a>
+              <a href="" class="btn btn--primary" data-wa target="_blank" rel="noopener">WhatsApp</a>
+              <a href="" class="btn btn--secondary" data-maps target="_blank" rel="noopener">Directions</a>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    // Hero image: show the flat fallback block only if the photo fails to load
+    function initHeroImage() {
+      const img = document.getElementById('hero-img');
+      const fallback = document.getElementById('hero-img-fallback');
+      if (!img || !fallback) return;
+      if (img.complete && img.naturalWidth > 0) return;
+      img.addEventListener('error', () => { img.style.display = 'none'; fallback.classList.remove('hidden'); });
+    }
+
+    // ==========================================================================
+    // EVENTS
+    // ==========================================================================
+    function bindEvents() {
+      document.querySelectorAll('input[name="store"]').forEach(input => {
+        input.addEventListener('change', e => {
+          if (e.target.checked) {
+            currentStoreId = e.target.value;
+            saveChoice(currentStoreId);
+            renderAll();
+          }
+        });
+      });
+    }
+
+    // ==========================================================================
+    // BOOT
+    // ==========================================================================
+    currentStoreId = loadStoredChoice();
+    initCategories();
+    initStores();
+    initHeroImage();
+    bindEvents();
+    renderAll();
+  </script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <!-- Background -->
+  <rect width="1200" height="630" fill="#080B14"/>
+
+  <!-- Decorative scrim gradient (eased) -->
+  <defs>
+    <linearGradient id="ogScrim" x1="0" y1="0" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0%" stop-color="hsl(224 55% 5%)" stop-opacity="0"/>
+      <stop offset="8%" stop-color="hsl(224 55% 5%)" stop-opacity="0.013"/>
+      <stop offset="15%" stop-color="hsl(224 55% 5%)" stop-opacity="0.049"/>
+      <stop offset="22%" stop-color="hsl(224 55% 5%)" stop-opacity="0.104"/>
+      <stop offset="29%" stop-color="hsl(224 55% 5%)" stop-opacity="0.175"/>
+      <stop offset="35%" stop-color="hsl(224 55% 5%)" stop-opacity="0.259"/>
+      <stop offset="41%" stop-color="hsl(224 55% 5%)" stop-opacity="0.352"/>
+      <stop offset="47%" stop-color="hsl(224 55% 5%)" stop-opacity="0.45"/>
+      <stop offset="53%" stop-color="hsl(224 55% 5%)" stop-opacity="0.55"/>
+      <stop offset="59%" stop-color="hsl(224 55% 5%)" stop-opacity="0.648"/>
+      <stop offset="65%" stop-color="hsl(224 55% 5%)" stop-opacity="0.741"/>
+      <stop offset="71%" stop-color="hsl(224 55% 5%)" stop-opacity="0.825"/>
+      <stop offset="78%" stop-color="hsl(224 55% 5%)" stop-opacity="0.896"/>
+      <stop offset="85%" stop-color="hsl(224 55% 5%)" stop-opacity="0.951"/>
+      <stop offset="92%" stop-color="hsl(224 55% 5%)" stop-opacity="0.987"/>
+      <stop offset="100%" stop-color="hsl(224 55% 5%)" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#ogScrim)"/>
+
+  <!-- Left column content -->
+  <g font-family="Archivo, Arial, sans-serif" fill="#F3F4F8">
+    <!-- Tagline -->
+    <text x="120" y="140" font-size="20" font-weight="500" letter-spacing="1.6" fill="#E0A93B">
+      Mens Wear | Western Dresses | Accessories
+    </text>
+
+    <!-- Main heading -->
+    <text x="120" y="230" font-size="56" font-weight="800" letter-spacing="-1.1" line-height="1.02">
+      <tspan x="120" dy="0">Western menswear for every</tspan>
+      <tspan x="120" dy="62">occasion, from three stores</tspan>
+      <tspan x="120" dy="62">in Kanyakumari district.</tspan>
+    </text>
+
+    <!-- Subtext -->
+    <g font-family="Figtree, system-ui, sans-serif" fill="#98A2C2" font-size="22" font-weight="400" line-height="1.6">
+      <text x="120" y="450" style="max-width: 55ch;">Shirts, pants, denim, shorts, track pants, belts, accessories, footwear and inner wear.</text>
+    </g>
+
+    <!-- CTA line -->
+    <text x="120" y="530" font-size="20" font-weight="500" fill="#E0A93B">Message the store now.</text>
+  </g>
+
+  <!-- Right side: accent bar + store indicators -->
+  <g fill="#E0A93B">
+    <!-- Accent bar -->
+    <rect x="1000" y="120" width="4" height="390" rx="2"/>
+    <!-- Store dots -->
+    <circle cx="1002" cy="160" r="8"/>
+    <circle cx="1002" cy="315" r="8"/>
+    <circle cx="1002" cy="470" r="8"/>
+  </g>
+
+  <!-- Store labels on right -->
+  <g font-family="Figtree, system-ui, sans-serif" font-size="16" font-weight="500" fill="#E4E7F0">
+    <text x="1030" y="165" fill="#E0A93B">Nagercoil</text>
+    <text x="1030" y="320" fill="#E0A93B">Cherupaloor</text>
+    <text x="1030" y="475" fill="#E0A93B">Kalluthotti</text>
+  </g>
+
+  <!-- Footer credit -->
+  <text x="120" y="590" font-family="Figtree, system-ui, sans-serif" font-size="14" font-weight="500" fill="#4A5680">
+    © 2026 Teenage Casuals, Concept redesign by Design Deck
+  </text>
+</svg>
