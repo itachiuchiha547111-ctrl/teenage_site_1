@@ -457,16 +457,48 @@
     #stores-list {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
+      align-items: stretch;
       gap: clamp(14px, 2vw, 24px);
     }
     .store-entry {
-      align-content: start;
+      display: flex;
+      flex-direction: column;
+      align-self: stretch;
+      min-width: 0;
+      min-height: 380px;
       border: 1px solid var(--deep-line);
       background: linear-gradient(145deg, hsl(39 17% 17% / .92), hsl(39 17% 12% / .96));
       padding: clamp(22px, 2.5vw, 32px);
-      min-width: 0;
     }
-    .store-entry__actions .btn { flex: 1 1 auto; }
+    /* Reserve the same vertical space for one-line and two-line branch names. */
+    .store-entry__name {
+      min-height: 2.24em;
+      line-height: 1.12;
+      overflow-wrap: anywhere;
+    }
+    .store-entry__address {
+      min-height: 3em;
+      line-height: 1.5;
+    }
+    .store-entry__phone {
+      min-height: 1.5em;
+      line-height: 1.5;
+    }
+    .store-entry__actions {
+      display: grid;
+      grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
+      gap: 10px;
+      margin-top: auto;
+      padding-top: var(--space-2);
+    }
+    .store-entry__actions .btn {
+      width: 100%;
+      min-width: 0;
+      min-height: 50px;
+      padding-inline: 10px;
+      white-space: nowrap;
+    }
+    .store-entry__actions .btn:last-child { grid-column: 1 / -1; }
     .looks__grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
     .footer__grid { align-items: start; }
     .footer__links a, .footer__links span { overflow-wrap: anywhere; }
@@ -505,7 +537,8 @@
       .look-item__caption span { font-size: 12px; letter-spacing: 0; }
       #stores-list { grid-template-columns: 1fr; }
       .store-entry { padding: 24px 20px; }
-      .store-entry__actions { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+      .store-entry { min-height: 350px; }
+      .store-entry__actions { grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 8px; }
       .store-entry__actions .btn { min-width: 0; padding: 12px 8px; font-size: 10px; letter-spacing: .07em; }
       .footer__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 30px 20px; }
       .footer__grid > div:first-child { grid-column: 1 / -1; }
@@ -517,7 +550,9 @@
       .topbar__socials { display: none; }
       .footer__grid { grid-template-columns: 1fr; }
       .footer__grid > div:first-child { grid-column: auto; }
-      .store-entry__actions { grid-template-columns: 1fr; }
+      .store-entry { min-height: 340px; }
+      .store-entry__actions { grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); }
+      .store-entry__actions .btn { font-size: 9px; letter-spacing: .04em; padding-inline: 5px; }
       .looks__grid { gap: 20px 10px; }
       .look-item__caption { letter-spacing: .06em; }
     }
