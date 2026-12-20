@@ -573,7 +573,7 @@
     </section>
 
     <figure class="hero__media" id="hero-media" data-reveal style="--d:200ms">
-      <img id="hero-img" src="https://images.unsplash.com/photo-1521866180351-33399e5b90b6?w=1600&h=900&fit=crop&q=80" alt="Editorial menswear look in a dark casual jacket" width="1600" height="900" fetchpriority="high" loading="eager" decoding="async">
+      <img id="hero-img" src="https://images.unsplash.com/photo-1604088122238-48cac512c0d7?w=1600&h=900&fit=crop&q=80" alt="Man wearing black and white track pants" width="1600" height="900" fetchpriority="high" loading="eager" decoding="async">
       <div class="hero__media-fallback hidden" id="hero-img-fallback">Store photo</div>
     </figure>
 
@@ -599,7 +599,7 @@
         <div class="split__grid">
           <article class="split__card" data-reveal>
             <div class="split__media">
-              <img src="https://images.unsplash.com/photo-1596602712487-8390b6e5e6e6?w=800&h=1000&fit=crop&q=80" alt="Editorial styling reference for a formal shirt" width="800" height="1000" loading="lazy" decoding="async">
+              <img src="https://images.unsplash.com/photo-1654991696384-d713d6f41487?w=800&h=1000&fit=crop&q=80" alt="Editorial styling reference for a formal shirt" width="800" height="1000" loading="lazy" decoding="async">
             </div>
             <div class="split__body">
               <h3>Formal shirts, ready in your size</h3>
@@ -609,7 +609,7 @@
           </article>
           <article class="split__card" data-reveal style="--d:120ms">
             <div class="split__media">
-              <img src="https://images.unsplash.com/photo-1515881200-80aa9ded6b2d?w=800&h=1000&fit=crop&q=80" alt="Editorial styling reference for smart casual trousers" width="800" height="1000" loading="lazy" decoding="async">
+              <img src="https://images.unsplash.com/photo-1627520675050-0cea40027ff5?w=800&h=1000&fit=crop&q=80" alt="Editorial styling reference for smart casual trousers" width="800" height="1000" loading="lazy" decoding="async">
             </div>
             <div class="split__body">
               <h3>Trousers for work and weekends</h3>
@@ -743,6 +743,7 @@
         address: 'Cherupaloor, Kulasekaram',
         phone: '916385682661', phoneDisplay: '+91 63856 82661',
         mapsUrl: 'https://maps.app.goo.gl/XyRZDQjqSpCtSwEq9',
+        openMapsUrl: 'https://maps.app.goo.gl/a22BoqmZWpSqkoTy9',
         mapsQuery: 'Cherupaloor, Kulasekaram, Tamil Nadu, India'
       },
       kalluthotti: {
@@ -850,7 +851,7 @@
     function renderAll() {
       const store = getStore(currentStoreId);
       document.querySelectorAll('a[data-wa]').forEach(a => { a.href = buildWhatsAppUrl(store, a.dataset.waCat || ''); });
-      document.querySelectorAll('a[data-maps]').forEach(a => { a.href = buildMapsUrl(store); });
+      document.querySelectorAll('a[data-maps]').forEach(a => { a.href = store.openMapsUrl || buildMapsUrl(store); });
       document.querySelectorAll('input[name="store"]').forEach(input => { input.checked = input.value === currentStoreId; });
     }
     function renderTiles() {
