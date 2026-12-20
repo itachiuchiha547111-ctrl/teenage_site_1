@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#F7F2EA">
-  <meta name="description" content="Discover shirts, trousers, denim, shorts, track pants, accessories and footwear at Teenage Casuals, with stores in Nagercoil, Cherupaloor and Kalluthotti.">
-  <title>Teenage Casuals | Menswear & Casualwear in Kanyakumari</title>
+  <meta name="theme-color" content="#080B14">
+  <meta name="description" content="Western menswear from three stores in Kanyakumari district. Shirts, pants, denim, shorts, track pants, belts, accessories, footwear, inner wear. Check availability on WhatsApp.">
+  <title>Teenage Casuals — Menswear Stores in Kanyakumari District</title>
   <link rel="canonical" href="https://teenagecasuals.com/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700..800&family=Figtree:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="apple-touch-icon" href="favicon.svg">
   <meta property="og:type" content="website">
@@ -29,817 +29,679 @@
         "@type": "ClothingStore",
         "name": "Nagercoil",
         "telephone": "+91 90039 22660",
-        "address": { "@type": "PostalAddress", "streetAddress": "Opposite to Anna Stadium, Nagercoil", "addressLocality": "Nagercoil", "addressRegion": "Tamil Nadu", "addressCountry": "IN" }
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Opposite to Anna Stadium, Nagercoil",
+          "addressLocality": "Nagercoil",
+          "addressRegion": "Tamil Nadu",
+          "addressCountry": "IN"
+        }
       },
       {
         "@type": "ClothingStore",
         "name": "Cherupaloor",
         "telephone": "+91 63856 82661",
-        "address": { "@type": "PostalAddress", "streetAddress": "Cherupaloor, Kulasekaram", "addressLocality": "Kulasekaram", "addressRegion": "Tamil Nadu", "addressCountry": "IN" }
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Cherupaloor, Kulasekaram",
+          "addressLocality": "Kulasekaram",
+          "addressRegion": "Tamil Nadu",
+          "addressCountry": "IN"
+        }
       },
       {
         "@type": "ClothingStore",
         "name": "Kalluthotti",
         "telephone": "+91 63826 02660",
-        "address": { "@type": "PostalAddress", "streetAddress": "Kalluthotti, Marthandam", "addressLocality": "Marthandam", "addressRegion": "Tamil Nadu", "addressCountry": "IN" }
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Kalluthotti, Marthandam",
+          "addressLocality": "Marthandam",
+          "addressRegion": "Tamil Nadu",
+          "addressCountry": "IN"
+        }
       }
     ]
   }
   </script>
   <style>
     /* ==========================================================================
-       TOKENS — luxury ivory system
-       Warm paper, ink-black type, antique gold accent. One light system,
-       one deep band for stores. Colour grading via slight image filter.
+       DESIGN TOKENS — indigo ink hue (224) + single accent
        ========================================================================== */
     :root {
-      --paper: #F7F2EA;
-      --paper-2: #EFE7D8;
-      --paper-3: #E7DCC6;
-      --ink: #1C1913;
-      --ink-soft: #5A5548;
-      --gold: #C39A4A;
-      --gold-ink: #7E6125;
-      --line: #DCD0BA;
-      --deep: #201D16;
-      --deep-soft: #BDB29B;
-      --deep-line: #3A352A;
+      /* Neutrals — one hue */
+      --ink-950: #080B14; /* page */
+      --ink-900: #0E1220; /* raised */
+      --ink-800: #151B2E; /* inputs, hover */
+      --ink-700: #1E2640; /* hairlines */
+      --ink-500: #4A5680; /* disabled, icons */
+      --ink-300: #98A2C2; /* secondary text */
+      --ink-100: #E4E7F0; /* body text */
+      --ink-50:  #F3F4F8; /* headings */
 
-      --shadow: 0 24px 48px -24px hsl(36 30% 12% / .35);
-      --shadow-card: 0 18px 36px -20px hsl(36 30% 12% / .30);
+      /* Accent — gold */
+      --accent: #E0A93B;
 
-      --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px;
-      --space-5: 20px; --space-6: 24px; --space-8: 32px; --space-10: 40px;
-      --space-12: 48px; --space-16: 64px; --space-20: 80px; --space-24: 96px;
+      /* Shadows — tinted with hue */
+      --shadow: 0 16px 32px -18px hsl(224 70% 3% / .8);
+      --shadow-accent: 0 10px 20px -12px hsl(40 80% 30% / .6);
 
-      --radius: 2px;
-      --radius-full: 999px;
-      --border: 1px solid var(--line);
-      --duration-fast: 180ms;
-      --ease: cubic-bezier(.22,1,.36,1);
-      --reveal-distance: 28px;
-      --reveal-duration: 700ms;
-      --max-width: 1240px;
-      --header-h: 76px;
+      /* Spacing — 4px scale */
+      --space-1: 4px;
+      --space-2: 8px;
+      --space-3: 12px;
+      --space-4: 16px;
+      --space-5: 20px;
+      --space-6: 24px;
+      --space-8: 32px;
+      --space-10: 40px;
+      --space-12: 48px;
+      --space-16: 64px;
+      --space-20: 80px;
+      --space-24: 96px;
+
+      /* Radius, border, duration set */
+      --radius: 4px;
+      --border: 1px solid var(--ink-700);
+      --duration: 160ms;
+      --ease: cubic-bezier(.2,.7,.2,1);
+
+      /* Eased gradient stops (alpha of hsl(224 55% 5%)) — ONLY for image scrims */
+      --scrim: linear-gradient(to bottom,
+        hsl(224 55% 5% / 0) 0%,
+        hsl(224 55% 5% / 0.013) 8%,
+        hsl(224 55% 5% / 0.049) 15%,
+        hsl(224 55% 5% / 0.104) 22%,
+        hsl(224 55% 5% / 0.175) 29%,
+        hsl(224 55% 5% / 0.259) 35%,
+        hsl(224 55% 5% / 0.352) 41%,
+        hsl(224 55% 5% / 0.45) 47%,
+        hsl(224 55% 5% / 0.55) 53%,
+        hsl(224 55% 5% / 0.648) 59%,
+        hsl(224 55% 5% / 0.741) 65%,
+        hsl(224 55% 5% / 0.825) 71%,
+        hsl(224 55% 5% / 0.896) 78%,
+        hsl(224 55% 5% / 0.951) 85%,
+        hsl(224 55% 5% / 0.987) 92%,
+        hsl(224 55% 5% / 1) 100%
+      );
+
+      /* Container max-width */
+      --max-width: 1200px;
     }
-    @media (max-width: 767px) {
-      :root { --reveal-distance: 14px; --reveal-duration: 420ms; --header-h: 64px; }
-    }
 
+    /* ==========================================================================
+       RESET & BASE
+       ========================================================================== */
     *, *::before, *::after { box-sizing: border-box; }
-    html {
-      scroll-behavior: smooth;
-      scroll-padding-top: calc(var(--header-h) + var(--space-4));
-      -webkit-text-size-adjust: 100%;
+    html { -webkit-text-size-adjust: 100%; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
     }
+
     body {
-      margin: 0; background: var(--paper); color: var(--ink);
-      font-family: "Jost", system-ui, sans-serif;
-      font-size: 17px; line-height: 1.65; font-weight: 400;
-      -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
-      overflow-x: clip;
+      margin: 0;
+      background: var(--ink-950);
+      color: var(--ink-100);
+      font-family: "Figtree", system-ui, sans-serif;
+      font-size: 17px;
+      line-height: 1.6;
+      font-weight: 400;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
     }
-    img { max-width: 100%; display: block; }
+
+    /* Typography — display: Archivo 700-800, tight tracking, line-height 1.02 */
+    h1, h2, h3, h4 {
+      margin: 0;
+      font-family: "Archivo", system-ui, sans-serif;
+      font-weight: 700;
+      line-height: 1.02;
+      letter-spacing: -0.02em;
+      color: var(--ink-50);
+      text-transform: none;
+    }
+    h1 { font-size: clamp(32px, 5vw, 56px); }
+    h2 { font-size: clamp(24px, 3.5vw, 40px); }
+    h3 { font-size: clamp(20px, 2.5vw, 28px); }
+
+    p { margin: 0 0 var(--space-4); max-width: 65ch; }
+
     a { color: inherit; text-decoration: none; }
-    p { margin: 0; }
+    img { max-width: 100%; height: auto; display: block; }
 
-    h1, h2, h3 {
-      margin: 0; font-family: "Cormorant Garamond", Georgia, serif;
-      font-weight: 600; line-height: 1.12; letter-spacing: .01em; color: var(--ink);
-    }
-    h1 { font-size: clamp(38px, 6vw, 68px); }
-    h2 { font-size: clamp(30px, 4vw, 46px); }
-    h3 { font-size: clamp(22px, 2.6vw, 30px); }
-
-    .eyebrow {
-      font-size: 12px; font-weight: 600; letter-spacing: .34em;
-      text-transform: uppercase; color: var(--gold-ink);
-    }
-    .lede { color: var(--ink-soft); font-size: 18px; line-height: 1.7; }
-
+    /* Monospace for numbers — slashed zeros */
     .mono, [data-mono] {
-      font-family: "JetBrains Mono", monospace;
+      font-family: "JetBrains Mono", "SF Mono", monospace;
       font-variant-numeric: slashed-zero tabular-nums;
-      font-feature-settings: "zero" 1; font-weight: 500;
+      font-feature-settings: "zero" 1;
+      font-weight: 500;
     }
-    ::selection { background: var(--gold); color: var(--ink); }
-    mark { background: var(--gold); color: var(--ink); }
-    :focus-visible { outline: 2px solid var(--gold-ink); outline-offset: 3px; }
 
-    .container { width: 100%; max-width: var(--max-width); margin: 0 auto; padding: 0 var(--space-5); }
-    .section { padding: var(--space-20) 0; }
-    @media (max-width: 767px) { .section { padding: var(--space-12) 0; } }
+    /* Selection */
+    ::selection { background: var(--accent); color: var(--ink-950); }
+    mark { background: var(--accent); color: var(--ink-950); }
 
-    .section-head { text-align: center; display: grid; gap: var(--space-3); justify-items: center; margin-bottom: var(--space-12); }
-    .section-head p { color: var(--ink-soft); max-width: 56ch; }
-    .rule-gold { width: 56px; height: 2px; background: var(--gold); border: 0; margin: 0; }
+    /* Focus ring — never remove */
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
 
+    /* Buttons — single line, no wrap */
     .btn {
-      display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2);
-      white-space: nowrap; min-height: 48px;
-      padding: var(--space-3) var(--space-8);
-      font-family: "Jost", system-ui, sans-serif; font-size: 14px; font-weight: 600;
-      letter-spacing: .22em; text-transform: uppercase;
-      border: 1px solid var(--ink); border-radius: var(--radius); cursor: pointer;
-      transition: transform var(--duration-fast) var(--ease), background var(--duration-fast) var(--ease), color var(--duration-fast) var(--ease), border-color var(--duration-fast) var(--ease);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-2);
+      white-space: nowrap;
+      padding: var(--space-3) var(--space-5);
+      font-family: "Figtree", system-ui, sans-serif;
+      font-size: 16px;
+      font-weight: 500;
+      line-height: 1;
+      border: var(--border);
+      border-radius: var(--radius);
+      cursor: pointer;
+      min-height: 44px;
+      transition: transform var(--duration) var(--ease), opacity var(--duration) var(--ease);
     }
-    .btn:active { transform: scale(.98); }
-    .btn--dark { background: var(--ink); color: var(--paper); }
-    .btn--dark:hover { background: var(--gold); border-color: var(--gold); color: var(--ink); transform: translateY(-2px); }
-    .btn--gold { background: var(--gold); border-color: var(--gold); color: var(--ink); box-shadow: var(--shadow-card); }
-    .btn--gold:hover { transform: translateY(-2px); }
-    .btn--ghost { background: transparent; color: var(--ink); border-color: var(--ink); }
-    .btn--ghost:hover { background: var(--ink); color: var(--paper); transform: translateY(-2px); }
-    .btn--text {
-      background: none; border: 0; padding: 0; min-height: 44px;
-      color: var(--gold-ink); letter-spacing: .18em; justify-content: flex-start;
-      flex-direction: column; align-items: flex-start; gap: var(--space-1);
-    }
-    .btn--text:hover { color: var(--ink); }
-    .btn--text::after {
-      content: ""; height: 1px; background: currentColor; width: 100%;
-      transform: scaleX(0); transform-origin: left;
-      transition: transform var(--duration-fast) var(--ease);
-    }
-    .btn--text:hover::after { transform: scaleX(1); }
-    .btn--light { background: transparent; color: var(--paper); border-color: var(--paper); }
-    .btn--light:hover { background: var(--gold); border-color: var(--gold); color: var(--ink); transform: translateY(-2px); }
-    .btn--gold-light { background: var(--gold); border-color: var(--gold); color: var(--ink); }
-    .btn--gold-light:hover { transform: translateY(-2px); }
+    .btn:active { transform: scale(0.98); }
+    .btn:disabled { opacity: 0.5; cursor: not-allowed; }
 
+    .btn--primary {
+      background: var(--accent);
+      color: var(--ink-950);
+      border-color: transparent;
+      box-shadow: var(--shadow-accent);
+    }
+    .btn--primary:hover { transform: translateY(-1px); }
+    .btn--primary:focus-visible { box-shadow: var(--shadow-accent), 0 0 0 3px var(--accent); }
+
+    .btn--secondary {
+      background: transparent;
+      color: var(--ink-100);
+      border-color: var(--ink-700);
+    }
+    .btn--secondary:hover { background: var(--ink-800); transform: translateY(-1px); }
+    .btn--secondary:focus-visible { box-shadow: 0 0 0 3px var(--accent); }
+
+    .btn--text {
+      background: transparent;
+      color: var(--ink-100);
+      border-color: transparent;
+      padding: var(--space-2) 0;
+    }
+    .btn--text:hover { color: var(--accent); }
+    .btn--text:focus-visible { box-shadow: 0 0 0 3px var(--accent); border-radius: var(--radius); }
+
+    /* Stack buttons full-width on mobile */
+    @media (max-width: 639px) {
+      .hero__actions .btn,
+      .store-entry__actions .btn,
+      .category-item__btn { width: 100%; }
+    }
+
+    /* Skip link */
     .skip-link {
-      position: absolute; top: 0; left: var(--space-4); z-index: 1000;
+      position: absolute;
+      top: 0;
+      left: var(--space-4);
       padding: var(--space-2) var(--space-4);
-      background: var(--ink); color: var(--paper); font-weight: 500;
-      transform: translateY(-110%);
-      transition: transform var(--duration-fast) var(--ease);
+      background: var(--accent);
+      color: var(--ink-950);
+      font-weight: 500;
+      border-radius: var(--radius);
+      z-index: 1000;
+      transform: translateY(-100%);
+      transition: transform var(--duration) var(--ease);
     }
     .skip-link:focus { transform: translateY(0); }
 
-    [data-reveal] {
-      opacity: 0; transform: translateY(var(--reveal-distance));
-      transition: opacity var(--reveal-duration) var(--ease) var(--d, 0ms),
-                  transform var(--reveal-duration) var(--ease) var(--d, 0ms);
-      will-change: opacity, transform;
+    /* Layout */
+    .container {
+      width: 100%;
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 var(--space-4);
     }
-    [data-reveal].is-in { opacity: 1; transform: translateY(0); }
 
-    /* Announcement bar */
-    .topbar {
-      background: var(--ink); color: var(--paper);
-      font-size: 12px; letter-spacing: .26em; text-transform: uppercase; font-weight: 500;
-    }
-    .topbar__inner {
-      display: flex; align-items: center; justify-content: space-between; gap: var(--space-4);
-      min-height: 38px; padding-top: var(--space-2); padding-bottom: var(--space-2);
-    }
-    .topbar__msg { margin: 0; }
-    .topbar__socials a { display: inline-flex; align-items: center; color: var(--paper); min-height: 32px; padding: var(--space-1); }
-    .topbar__socials a:hover { color: var(--gold); }
-    .topbar__socials svg { width: 16px; height: 16px; fill: currentColor; }
-    @media (max-width: 767px) { .topbar__msg { letter-spacing: .16em; font-size: 11px; } }
+    .section { padding: var(--space-16) 0; }
 
-    /* Header — 3-column centred brand on desktop, compact split on mobile */
+    /* Hairline divider */
+    .hairline { border-top: var(--border); margin: 0; }
+
+    /* ==========================================================================
+       HEADER — sticky, solid ink-950, no blur
+       ========================================================================== */
     .header {
-      position: sticky; top: 0; z-index: 100;
-      background: var(--paper); border-bottom: var(--border);
-      transition: box-shadow var(--duration-fast) var(--ease);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--ink-950);
+      border-bottom: var(--border);
     }
-    .header.is-scrolled { box-shadow: var(--shadow-card); }
     .header__inner {
-      display: grid; grid-template-columns: 1fr auto 1fr; align-items: center;
-      gap: var(--space-4); min-height: var(--header-h);
-    }
-    .header__nav { display: flex; gap: var(--space-8); justify-self: start; }
-    .header__nav a {
-      font-size: 13px; font-weight: 500; letter-spacing: .24em; text-transform: uppercase;
-      padding: var(--space-2) 0; position: relative; min-height: 44px; display: inline-flex; align-items: center;
-    }
-    .header__nav a::after {
-      content: ""; position: absolute; left: 0; bottom: var(--space-1); height: 1px; width: 100%;
-      background: var(--gold-ink); transform: scaleX(0); transform-origin: left;
-      transition: transform var(--duration-fast) var(--ease);
-    }
-    .header__nav a:hover::after { transform: scaleX(1); }
-    .header__brand { justify-self: center; text-align: center; display: grid; gap: 2px; padding: var(--space-2) 0; }
-    .header__monogram {
-      font-family: "Cormorant Garamond", Georgia, serif; font-weight: 600;
-      font-size: 26px; line-height: 1; color: var(--ink); letter-spacing: .06em;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-4);
+      height: var(--space-16);
     }
     .header__wordmark {
-      font-size: 12px; font-weight: 600; letter-spacing: .42em; text-transform: uppercase;
-      color: var(--ink); white-space: nowrap;
+      font-family: "Archivo", system-ui, sans-serif;
+      font-weight: 800;
+      font-size: 18px;
+      letter-spacing: -0.02em;
+      color: var(--ink-50);
+      white-space: nowrap;
     }
-    .header__actions { justify-self: end; display: flex; }
-    .header__actions .btn { padding: var(--space-2) var(--space-5); min-height: 44px; }
-    @media (max-width: 860px) {
-      .header__inner { grid-template-columns: auto 1fr; }
-      .header__nav { display: none; }
-      .header__brand { justify-self: start; text-align: left; }
-      .header__monogram { display: none; }
-      .header__wordmark { font-size: 11px; letter-spacing: .28em; }
-      .header__actions .btn { padding: var(--space-2) var(--space-4); font-size: 11px; letter-spacing: .12em; }
-    }
+    .header__btn { flex-shrink: 0; }
 
-    /* Hero — text block, then image below it. Nothing overlaps. */
-    .hero { padding: var(--space-16) 0 0; text-align: center; }
-    @media (max-width: 767px) { .hero { padding-top: var(--space-10); } }
-    .hero__title { max-width: 18ch; margin: var(--space-4) auto 0; text-wrap: balance; }
-    .hero__desc { max-width: 58ch; margin: var(--space-5) auto 0; color: var(--ink-soft); }
+    /* ==========================================================================
+       HERO — min-height 100svh with 100vh fallback, left-aligned
+       ========================================================================== */
+    .hero {
+      min-height: 100vh;
+      min-height: 100svh;
+      display: grid;
+      grid-template-columns: 1fr;
+      align-content: center;
+      gap: var(--space-10);
+      padding: var(--space-12) 0;
+    }
+    .hero__content { display: grid; gap: var(--space-5); }
+    .hero__desc { color: var(--ink-300); font-size: 18px; line-height: 1.6; max-width: 55ch; }
     .hero__tagline {
-      margin-top: var(--space-4); font-size: 13px; font-weight: 500;
-      letter-spacing: .3em; text-transform: uppercase; color: var(--gold-ink);
+      font-size: 14px;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      color: var(--ink-300);
     }
-    .branch-selector {
-      border: 0; margin: var(--space-8) auto 0; padding: 0;
-      display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-3);
+    .hero__actions { display: flex; flex-wrap: wrap; gap: var(--space-3); margin-top: var(--space-2); }
+    .hero__urgency {
+      margin-top: var(--space-2);
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--accent);
     }
-    .branch-selector__pill input { position: absolute; opacity: 0; pointer-events: none; }
-    .branch-selector__pill span {
-      display: inline-flex; align-items: baseline; gap: var(--space-2);
-      min-height: 48px; padding: var(--space-3) var(--space-5);
-      border: 1px solid var(--line); border-radius: var(--radius-full);
-      background: #fffdf9; cursor: pointer; white-space: nowrap;
-      font-size: 15px; font-weight: 500; color: var(--ink-soft);
-      transition: border-color var(--duration-fast) var(--ease), background var(--duration-fast) var(--ease), color var(--duration-fast) var(--ease), transform var(--duration-fast) var(--ease);
+    .hero__image {
+      aspect-ratio: 4 / 5;
+      border-radius: var(--radius);
+      overflow: hidden;
+      background: var(--ink-800);
+      position: relative;
     }
-    .branch-selector__pill span small { font-size: 13px; color: var(--ink-soft); font-weight: 400; }
-    .branch-selector__pill input:checked + span { background: var(--ink); border-color: var(--ink); color: var(--paper); }
-    .branch-selector__pill input:checked + span small { color: var(--gold); }
-    .branch-selector__pill input:focus-visible + span { outline: 2px solid var(--gold-ink); outline-offset: 3px; }
-    .branch-selector__pill:hover span { transform: translateY(-2px); border-color: var(--ink); }
-    .hero__actions { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-4); margin-top: var(--space-6); }
-    .hero__urgency { margin-top: var(--space-4); font-size: 14px; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--gold-ink); }
-    .hero__media {
-      margin: var(--space-12) auto 0; height: clamp(320px, 56svh, 560px);
-      overflow: hidden; position: relative; background: var(--paper-2);
+    .hero__image { box-shadow: var(--shadow); }
+    .hero__image img { width: 100%; height: 100%; object-fit: cover; }
+    .hero__image::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: var(--scrim);
+      pointer-events: none;
     }
-    .hero__media img {
-      position: absolute; left: 0; top: 0; width: 100%; height: 100%;
-      object-fit: cover; object-position: center 36%;
-      filter: saturate(.98) contrast(1.1) brightness(1.02);
-      will-change: transform;
+    .hero__image-fallback {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--ink-300);
+      font-size: 14px;
+      font-weight: 500;
+      background: var(--ink-800);
     }
-    .hero__media-fallback {
-      position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
-      color: var(--ink-soft); letter-spacing: .3em; text-transform: uppercase; font-size: 13px; font-weight: 500;
-    }
+    .hero__image-fallback.hidden { display: none; }
 
-    /* Category circles */
-    .tiles__row { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-8) var(--space-6); }
-    .tile { display: grid; justify-items: center; gap: var(--space-3); width: 168px; text-align: center; padding: var(--space-2) 0; }
-    .tile__img {
-      width: 168px; height: 168px; border-radius: var(--radius-full);
-      overflow: hidden; background: var(--paper-2); box-shadow: var(--shadow-card);
-      transition: transform var(--duration-fast) var(--ease), box-shadow var(--duration-fast) var(--ease);
-    }
-    .tile__img img { width: 100%; height: 100%; object-fit: cover; filter: saturate(1.0) contrast(1.1) brightness(1.0); }
-    .tile:hover .tile__img, .tile:focus-visible .tile__img { transform: translateY(-4px) scale(1.02); }
-    .tile__label { font-size: 15px; font-weight: 500; letter-spacing: .06em; color: var(--ink); }
-    .tile__sub { font-size: 13px; color: var(--ink-soft); margin-top: -6px; }
-    @media (max-width: 767px) {
-      .tiles__row {
-        flex-wrap: nowrap; justify-content: flex-start;
-        overflow-x: auto; padding: var(--space-2) var(--space-2) var(--space-4);
-        scroll-snap-type: x mandatory; scrollbar-width: none;
+    @media (min-width: 768px) {
+      .hero {
+        grid-template-columns: 1.2fr 1fr;
+        grid-template-rows: auto 1fr;
+        align-items: start;
       }
-      .tiles__row::-webkit-scrollbar { display: none; }
-      .tile { scroll-snap-align: start; flex: 0 0 auto; width: 132px; }
-      .tile__img { width: 132px; height: 132px; }
+      .hero__content { grid-column: 1; padding-top: var(--space-8); }
+      .hero__image {
+        grid-column: 2;
+        grid-row: 1 / 3;
+        position: sticky;
+        top: var(--space-20);
+        max-height: calc(100svh - var(--space-20));
+      }
     }
 
-    /* Editorial split — text below image */
-    .split { background: var(--paper-2); border-top: var(--border); border-bottom: var(--border); }
-    .split__grid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-10); }
-    @media (max-width: 767px) { .split__grid { grid-template-columns: 1fr; gap: var(--space-12); } }
-    .split__media { aspect-ratio: 4/5; overflow: hidden; background: var(--paper-3); box-shadow: var(--shadow); }
-    .split__media img { width: 100%; height: 100%; object-fit: cover; filter: saturate(1.0) contrast(1.1) brightness(1.0); transition: transform 900ms var(--ease); }
-    .split__card:hover .split__media img { transform: scale(1.035); }
-    .split__body { padding-top: var(--space-6); display: grid; gap: var(--space-3); justify-items: start; }
-    .split__body p { color: var(--ink-soft); max-width: 46ch; }
-    .split__body .btn { margin-top: var(--space-2); }
-
-    /* Category index */
-    .category-item { display: grid; gap: var(--space-2); padding: var(--space-8) 0; border-top: var(--border); }
-    .category-item:last-child { border-bottom: var(--border); }
-    .category-item__name { font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(26px,3vw,36px); font-weight: 600; color: var(--ink); }
-    .category-item__subtypes { color: var(--ink-soft); font-size: 16px; }
-    .category-item__btn { justify-self: start; margin-top: var(--space-1); }
-
-    /* Looks */
-    .looks { background: var(--paper-2); border-top: var(--border); border-bottom: var(--border); }
-    .looks__grid { display: grid; grid-template-columns: repeat(3,1fr); gap: var(--space-8) var(--space-6); }
-    @media (max-width: 1023px) { .looks__grid { grid-template-columns: repeat(2,1fr); } }
-    .look-item { display: grid; gap: var(--space-3); margin: 0; }
-    .look-item__image { aspect-ratio: 4/5; overflow: hidden; background: var(--paper-3); box-shadow: var(--shadow-card); }
-    .look-item__image img { width: 100%; height: 100%; object-fit: cover; filter: saturate(1.0) contrast(1.1) brightness(1.0); transition: transform 900ms var(--ease); }
-    .look-item:hover .look-item__image img { transform: scale(1.04); }
-    .look-item__caption { font-size: 14px; font-weight: 600; letter-spacing: .22em; text-transform: uppercase; color: var(--ink); }
-    .look-item__caption span { display: block; margin-top: 2px; font-size: 13px; font-weight: 400; letter-spacing: .04em; text-transform: none; color: var(--ink-soft); }
-
-    /* Stores (deep band) */
-    .stores { background: var(--deep); color: var(--paper); }
-    .stores h2 { color: var(--paper); }
-    .stores .section-head p { color: var(--deep-soft); }
-    .store-entry { display: grid; gap: var(--space-3); padding: var(--space-10) 0; border-top: 1px solid var(--deep-line); }
-    .store-entry:last-child { border-bottom: 1px solid var(--deep-line); }
-    .store-entry__name { font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(28px,3vw,38px); font-weight: 600; color: var(--paper); margin: 0; }
-    .store-entry__address { color: var(--deep-soft); font-size: 16px; }
-    .store-entry__phone { color: var(--paper); font-size: 16px; letter-spacing: .04em; }
-    .store-entry__actions { display: flex; flex-wrap: wrap; gap: var(--space-3); margin-top: var(--space-2); }
-
-    /* Footer */
-    .footer { padding: var(--space-16) 0 var(--space-8); }
-    .footer__grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1.2fr; gap: var(--space-10); padding-bottom: var(--space-12); }
-    @media (max-width: 860px) { .footer__grid { grid-template-columns: 1fr 1fr; } }
-    @media (max-width: 480px) { .footer__grid { grid-template-columns: 1fr; } }
-    .footer__brand-name { font-family: "Cormorant Garamond", Georgia, serif; font-size: 28px; font-weight: 600; letter-spacing: .04em; margin: 0; }
-    .footer__tagline { margin-top: var(--space-2); color: var(--ink-soft); font-size: 15px; max-width: 34ch; }
-    .footer h3 {
-      font-family: "Jost", system-ui, sans-serif; font-size: 13px; font-weight: 600;
-      letter-spacing: .3em; text-transform: uppercase; margin: 0 0 var(--space-4);
+    /* ==========================================================================
+       BRANCH SELECTOR — three-option radio group
+       ========================================================================== */
+    .branch-selector {
+      display: grid;
+      gap: var(--space-2);
+      margin-top: var(--space-4);
+      padding: var(--space-4);
+      background: var(--ink-900);
+      border: var(--border);
+      border-radius: var(--radius);
     }
-    .footer__links { display: grid; gap: var(--space-2); }
-    .footer__links a, .footer__links span { color: var(--ink-soft); font-size: 15px; padding: var(--space-1) 0; }
-    .footer__links a:hover { color: var(--gold-ink); }
-    .footer__social {
-      display: inline-flex; align-items: center; gap: var(--space-3);
-      margin-top: var(--space-4); padding: var(--space-3) var(--space-5);
-      border: 1px solid var(--ink); border-radius: var(--radius-full);
-      font-size: 13px; font-weight: 600; letter-spacing: .2em; text-transform: uppercase;
-      transition: background var(--duration-fast) var(--ease), color var(--duration-fast) var(--ease), transform var(--duration-fast) var(--ease);
+    .branch-selector__option {
+      display: flex;
+      align-items: center;
+      gap: var(--space-3);
+      padding: var(--space-3) 0;
+      cursor: pointer;
     }
-    .footer__social svg { width: 18px; height: 18px; fill: currentColor; }
-    .footer__social:hover { background: var(--ink); color: var(--paper); transform: translateY(-2px); }
-    .footer__base {
-      border-top: var(--border); padding-top: var(--space-6);
-      display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--space-3);
-      color: var(--ink-soft); font-size: 14px;
+    .branch-selector__input {
+      width: 18px;
+      height: 18px;
+      accent-color: var(--accent);
+      flex-shrink: 0;
     }
-    .footer__base a { color: var(--gold-ink); text-decoration: underline; text-underline-offset: 3px; }
-    .footer__base a:hover { color: var(--ink); }
+    .branch-selector__text { display: grid; gap: var(--space-1); }
+    .branch-selector__name { font-weight: 500; color: var(--ink-100); }
+    .branch-selector__address { font-size: 14px; font-weight: 500; color: var(--ink-300); }
 
-    .wa-float {
-      position: fixed; right: var(--space-5); bottom: calc(var(--space-5) + env(safe-area-inset-bottom));
-      z-index: 90; width: 56px; height: 56px; border-radius: var(--radius-full);
-      background: var(--gold); color: var(--ink);
-      display: flex; align-items: center; justify-content: center;
-      box-shadow: var(--shadow);
-      transition: transform var(--duration-fast) var(--ease);
+    /* ==========================================================================
+       CATEGORY INDEX — ruled list, single column, left-aligned
+       ========================================================================== */
+    .category-index { border-top: var(--border); }
+    .category-index__list { display: grid; gap: 0; }
+    .category-item {
+      display: grid;
+      gap: var(--space-2);
+      padding: var(--space-6) 0;
+      border-bottom: var(--border);
     }
-    .wa-float:hover { transform: translateY(-3px) scale(1.04); }
-    .wa-float svg { width: 28px; height: 28px; fill: currentColor; }
+    .category-item:last-child { border-bottom: none; }
+    .category-item__name {
+      font-family: "Archivo", system-ui, sans-serif;
+      font-weight: 700;
+      font-size: clamp(20px, 3vw, 28px);
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+      color: var(--ink-50);
+    }
+    .category-item__subtypes { font-size: 15px; font-weight: 500; color: var(--ink-300); line-height: 1.5; }
+    .category-item__btn { flex-shrink: 0; justify-self: start; }
 
+    /* ==========================================================================
+       LOOKS — photo grid, no cards, hidden until images confirmed
+       ========================================================================== */
+    .looks { border-top: var(--border); }
+    .looks__grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-6);
+      margin-top: var(--space-8);
+    }
+    @media (min-width: 640px) { .looks__grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (min-width: 1024px) { .looks__grid { grid-template-columns: repeat(3, 1fr); } }
+    .look-item { display: grid; gap: var(--space-2); }
+    .look-item__image {
+      aspect-ratio: 4 / 5;
+      border-radius: var(--radius);
+      overflow: hidden;
+      background: var(--ink-800);
+    }
+    .look-item__image img { width: 100%; height: 100%; object-fit: cover; transition: transform var(--duration) var(--ease); }
+    .look-item__image:hover img { transform: scale(1.03); }
+    .look-item__caption { font-size: 14px; font-weight: 500; color: var(--ink-300); text-align: left; }
+
+    /* ==========================================================================
+       STORES — three entries, hairline separated
+       ========================================================================== */
+    .stores { border-top: var(--border); }
+    .stores__list { display: grid; gap: 0; margin-top: var(--space-8); }
+    .store-entry {
+      display: grid;
+      gap: var(--space-3);
+      padding: var(--space-6) 0;
+      border-bottom: var(--border);
+    }
+    .store-entry:last-child { border-bottom: none; }
+    .store-entry__name { font-family: "Archivo", system-ui, sans-serif; font-weight: 700; font-size: 22px; color: var(--ink-50); }
+    .store-entry__address { font-size: 15px; font-weight: 500; color: var(--ink-300); line-height: 1.5; }
+    .store-entry__phone { font-size: 15px; font-weight: 500; color: var(--ink-100); }
+    .store-entry__actions { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-top: var(--space-2); }
+
+    /* ==========================================================================
+       FOOTER
+       ========================================================================== */
+    .footer {
+      border-top: var(--border);
+      padding: var(--space-8) 0;
+      color: var(--ink-300);
+      font-size: 14px;
+      font-weight: 500;
+    }
+    .footer__inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--space-4); align-items: center; }
+    .footer__credit a { color: var(--ink-300); text-decoration: underline; text-underline-offset: 2px; }
+    .footer__credit a:hover { color: var(--accent); }
+
+    /* ==========================================================================
+       UTILITIES
+       ========================================================================== */
+    .hidden { display: none !important; }
     .sr-only {
       position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
       overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0;
-    }
-    .hidden { display: none !important; }
-
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      *, *::before, *::after {
-        animation-duration: .01ms !important; animation-iteration-count: 1 !important;
-        transition-duration: .01ms !important;
-      }
-      [data-reveal] { opacity: 1; transform: none; }
-    }
-
-
-    /* Production polish: responsive rhythm, predictable image crops and no overflow. */
-    .container { padding-inline: clamp(18px, 4vw, 42px); }
-    .hero { padding-top: clamp(52px, 8vw, 104px); }
-    .hero__title { max-width: 17ch; text-wrap: balance; margin-inline: auto; }
-    .hero__desc { max-width: 60ch; margin-inline: auto; }
-    .hero__media {
-      width: min(100%, 1600px);
-      aspect-ratio: 16 / 7;
-      height: auto;
-      min-height: 0;
-      max-height: 680px;
-      margin: clamp(30px, 5vw, 64px) auto 0;
-      background: var(--paper-3);
-    }
-    .hero__media img {
-      position: absolute; inset: 0; width: 100%; height: 100%;
-      object-fit: cover; object-position: center 36%;
-    }
-    .tiles__row {
-      display: grid;
-      grid-template-columns: repeat(5, minmax(0, 1fr));
-      align-items: start;
-      justify-items: center;
-      gap: clamp(24px, 3vw, 42px) clamp(14px, 2vw, 28px);
-    }
-    .tile { width: 100%; max-width: 190px; min-width: 0; }
-    .tile__img { display: block; flex: none; width: min(100%, 168px); height: auto; aspect-ratio: 1; }
-    .tile__img img { width: 100%; height: 100%; object-fit: cover; }
-    .tile__label { line-height: 1.35; }
-    .tile__sub { max-width: 18ch; line-height: 1.4; }
-    .tile__img.is-broken { display: grid; place-items: center; }
-    .tile__img.is-broken::after { content: "TC"; color: var(--gold-ink); font: 600 24px "Cormorant Garamond", Georgia, serif; }
-    .split__media, .look-item__image { position: relative; }
-    .split__media img, .look-item__image img { width: 100%; height: 100%; object-fit: cover; }
-    #stores-list {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: clamp(14px, 2vw, 24px);
-    }
-    .store-entry {
-      align-content: start;
-      border: 1px solid var(--deep-line);
-      background: linear-gradient(145deg, hsl(39 17% 17% / .92), hsl(39 17% 12% / .96));
-      padding: clamp(22px, 2.5vw, 32px);
-      min-width: 0;
-    }
-    .store-entry__actions .btn { flex: 1 1 auto; }
-    .footer__grid { align-items: start; }
-    .footer__links a, .footer__links span { overflow-wrap: anywhere; }
-    .wa-float { width: 58px; height: 58px; }
-    img { color: transparent; }
-
-    @media (max-width: 1023px) {
-      .tiles__row { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-      #stores-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .hero__media { aspect-ratio: 16 / 8; }
-    }
-    @media (max-width: 767px) {
-      .container { padding-inline: 18px; }
-      .hero { padding-top: 46px; }
-      .hero__title { max-width: 15ch; font-size: clamp(42px, 11vw, 56px); }
-      .hero__desc { font-size: 16px; line-height: 1.65; }
-      .hero__tagline { font-size: 11px; letter-spacing: .18em; line-height: 1.8; }
-      .branch-selector { width: 100%; display: grid; grid-template-columns: 1fr; gap: 8px; }
-      .branch-selector__pill span { display: flex; justify-content: space-between; width: 100%; white-space: normal; text-align: left; }
-      .hero__actions { display: grid; grid-template-columns: 1fr; gap: 10px; }
-      .hero__actions .btn { width: 100%; white-space: normal; text-align: center; letter-spacing: .13em; padding-inline: 16px; }
-      .hero__media { width: 100%; aspect-ratio: 4 / 5; max-height: 560px; margin-top: 30px; }
-      .hero__media img { object-position: center 30%; }
-      .section-head { margin-bottom: 34px; }
-      .tiles__row { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px 10px; }
-      .tile { max-width: 132px; gap: 9px; }
-      .tile__img { display: block; width: min(100%, 112px); }
-      .tile__label { font-size: 13px; letter-spacing: .01em; }
-      .tile__sub { font-size: 11px; line-height: 1.3; }
-      .split__grid { gap: 40px; }
-      .split__media { aspect-ratio: 5 / 4; }
-      .split__body { padding-top: 18px; }
-      .looks__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 14px; }
-      .look-item__image { aspect-ratio: 4 / 5; }
-      .look-item__caption { font-size: 11px; letter-spacing: .12em; line-height: 1.45; }
-      .look-item__caption span { font-size: 12px; letter-spacing: 0; }
-      #stores-list { grid-template-columns: 1fr; }
-      .store-entry { padding: 24px 20px; }
-      .store-entry__actions { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
-      .store-entry__actions .btn { min-width: 0; padding: 12px 8px; font-size: 10px; letter-spacing: .07em; }
-      .footer__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 30px 20px; }
-      .footer__grid > div:first-child { grid-column: 1 / -1; }
-      .footer__base { font-size: 12px; }
-      .wa-float { right: 14px; bottom: calc(14px + env(safe-area-inset-bottom)); width: 54px; height: 54px; }
-    }
-    @media (max-width: 390px) {
-      .topbar__inner { justify-content: center; text-align: center; }
-      .topbar__socials { display: none; }
-      .footer__grid { grid-template-columns: 1fr; }
-      .footer__grid > div:first-child { grid-column: auto; }
-      .store-entry__actions { grid-template-columns: 1fr; }
-      .looks__grid { gap: 20px 10px; }
-      .look-item__caption { letter-spacing: .06em; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      .hero__media img, .tile__img img, .split__media img, .look-item__image img { transition: none !important; }
     }
   </style>
 </head>
 <body>
   <a href="#main" class="skip-link">Skip to content</a>
 
-  <div class="topbar">
-    <div class="container topbar__inner">
-      <p class="topbar__msg">Western menswear · Three stores in Kanyakumari district</p>
-      <div class="topbar__socials">
-        <a href="https://www.instagram.com/teenage_74/" target="_blank" rel="noopener" aria-label="Teenage Casuals on Instagram">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.9.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9-.1-1.3-.1-1.6-.1-4.8s0-3.6.1-4.8C2.4 4 4 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 3.6a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zm0 10.2a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z"/></svg>
-        </a>
-      </div>
-    </div>
-  </div>
-
-  <header class="header" id="site-header" role="banner">
+  <!-- HEADER -->
+  <header class="header" role="banner">
     <div class="container header__inner">
-      <nav class="header__nav" aria-label="Page">
-        <a href="#categories">Categories</a>
-        <a href="#looks">Looks</a>
-        <a href="#stores">Stores</a>
-      </nav>
-      <a class="header__brand" href="#main" aria-label="Teenage Casuals — home">
-        <span class="header__monogram" aria-hidden="true">TC</span>
-        <span class="header__wordmark">Teenage Casuals</span>
-      </a>
-      <div class="header__actions">
-        <a href="" class="btn btn--dark" data-wa data-wa-cat="check size" target="_blank" rel="noopener">Message store</a>
-      </div>
+      <span class="header__wordmark" aria-hidden="true">TEENAGE CASUALS</span>
+      <a href="" class="btn btn--primary header__btn" id="header-whatsapp" data-wa data-wa-cat="check size" target="_blank" rel="noopener">Message store</a>
     </div>
   </header>
 
   <main id="main">
-    <section class="hero container" aria-labelledby="hero-title">
-      <p class="eyebrow" data-reveal>Mens Wear · Western Dresses · Accessories</p>
-      <h1 class="hero__title" id="hero-title" data-reveal style="--d:80ms">Everyday menswear. A sharper way to dress.</h1>
-      <p class="lede hero__desc" data-reveal style="--d:160ms">Explore versatile essentials, standout casualwear and everyday accessories. Choose your nearest store and check sizes before you visit.</p>
-      <p class="hero__tagline" data-reveal style="--d:220ms">Nagercoil · Cherupaloor · Kalluthotti</p>
+    <!-- HERO -->
+    <section class="hero container" id="hero" aria-labelledby="hero-title">
+      <div class="hero__content">
+        <h1 id="hero-title">Western menswear for every occasion, from three stores in Kanyakumari district.</h1>
+        <p class="hero__desc">Shirts, pants, denim, shorts, track pants, belts, accessories, footwear and inner wear. Check your size before you make the trip.</p>
+        <p class="hero__tagline">Mens Wear | Western Dresses | Accessories</p>
 
-      <fieldset class="branch-selector" aria-label="Select a store" data-reveal style="--d:260ms">
-        <legend class="sr-only">Select a store</legend>
-        <label class="branch-selector__pill" for="store-nagercoil">
-          <input type="radio" name="store" value="nagercoil" id="store-nagercoil">
-          <span>Nagercoil <small>Anna Stadium</small></span>
-        </label>
-        <label class="branch-selector__pill" for="store-cherupaloor">
-          <input type="radio" name="store" value="cherupaloor" id="store-cherupaloor">
-          <span>Cherupaloor <small>Kulasekaram</small></span>
-        </label>
-        <label class="branch-selector__pill" for="store-kalluthotti">
-          <input type="radio" name="store" value="kalluthotti" id="store-kalluthotti">
-          <span>Kalluthotti <small>Marthandam</small></span>
-        </label>
-      </fieldset>
+        <!-- Branch Selector -->
+        <fieldset class="branch-selector" aria-label="Select a store">
+          <legend class="sr-only">Select a store</legend>
+          <label class="branch-selector__option" for="store-nagercoil">
+            <input type="radio" class="branch-selector__input" name="store" value="nagercoil" id="store-nagercoil">
+            <span class="branch-selector__text">
+              <span class="branch-selector__name">Nagercoil</span>
+              <span class="branch-selector__address">Opposite to Anna Stadium, Nagercoil</span>
+            </span>
+          </label>
+          <label class="branch-selector__option" for="store-cherupaloor">
+            <input type="radio" class="branch-selector__input" name="store" value="cherupaloor" id="store-cherupaloor">
+            <span class="branch-selector__text">
+              <span class="branch-selector__name">Cherupaloor</span>
+              <span class="branch-selector__address">Cherupaloor, Kulasekaram</span>
+            </span>
+          </label>
+          <label class="branch-selector__option" for="store-kalluthotti">
+            <input type="radio" class="branch-selector__input" name="store" value="kalluthotti" id="store-kalluthotti">
+            <span class="branch-selector__text">
+              <span class="branch-selector__name">Kalluthotti Marthandam</span>
+              <span class="branch-selector__address">Kalluthotti, Marthandam</span>
+            </span>
+          </label>
+        </fieldset>
 
-      <div class="hero__actions" data-reveal style="--d:320ms">
-        <a href="" class="btn btn--gold" data-wa data-wa-cat="check size" target="_blank" rel="noopener">Check my size on WhatsApp</a>
-        <a href="" class="btn btn--ghost" data-maps target="_blank" rel="noopener">Open in Google Maps</a>
+        <div class="hero__actions">
+          <a href="" class="btn btn--primary" id="hero-whatsapp" data-wa data-wa-cat="check size" target="_blank" rel="noopener">Check my size on WhatsApp</a>
+          <a href="" class="btn btn--secondary" id="hero-maps" data-maps target="_blank" rel="noopener">Open in Google Maps</a>
+        </div>
+        <p class="hero__urgency">Message the store now.</p>
       </div>
-      <p class="hero__urgency" data-reveal style="--d:380ms">Message the store now</p>
-    </section>
 
-    <figure class="hero__media" id="hero-media" data-reveal style="--d:200ms">
-      <img id="hero-img" src="https://images.unsplash.com/photo-1521866180351-33399e5b90b6?w=1600&h=900&fit=crop&q=80" alt="Editorial menswear look in a dark casual jacket" width="1600" height="900" fetchpriority="high" loading="eager" decoding="async">
-      <div class="hero__media-fallback hidden" id="hero-img-fallback">Store photo</div>
-    </figure>
-
-    <section class="tiles section" id="categories" aria-labelledby="tiles-title">
-      <div class="container">
-        <div class="section-head" data-reveal>
-          <p class="eyebrow">The Collection</p>
-          <h2 id="tiles-title">Shop by category</h2>
-          <hr class="rule-gold" aria-hidden="true">
-          <p>Select a category to ask the selected store about it on WhatsApp.</p>
-        </div>
-        <div class="tiles__row" id="tiles-row" role="list"></div>
-      </div>
-    </section>
-
-    <section class="split section" aria-labelledby="split-title">
-      <div class="container">
-        <div class="section-head" data-reveal>
-          <p class="eyebrow">In Store</p>
-          <h2 id="split-title">Pieces worth reaching for</h2>
-          <hr class="rule-gold" aria-hidden="true">
-        </div>
-        <div class="split__grid">
-          <article class="split__card" data-reveal>
-            <div class="split__media">
-              <img src="https://images.unsplash.com/photo-1596602712487-8390b6e5e6e6?w=800&h=1000&fit=crop&q=80" alt="Editorial styling reference for a formal shirt" width="800" height="1000" loading="lazy" decoding="async">
-            </div>
-            <div class="split__body">
-              <h3>Formal shirts, ready in your size</h3>
-              <p>Send us a message before you travel and the store will confirm whether your size is available in formal shirts, casual shirts, check shirts and printed shirts.</p>
-              <a href="" class="btn btn--dark" data-wa data-wa-cat="formal shirts" target="_blank" rel="noopener">Ask about shirts</a>
-            </div>
-          </article>
-          <article class="split__card" data-reveal style="--d:120ms">
-            <div class="split__media">
-              <img src="https://images.unsplash.com/photo-1515881200-80aa9ded6b2d?w=800&h=1000&fit=crop&q=80" alt="Editorial styling reference for smart casual trousers" width="800" height="1000" loading="lazy" decoding="async">
-            </div>
-            <div class="split__body">
-              <h3>Trousers for work and weekends</h3>
-              <p>Formal trousers, chinos, slim fit pants and cotton pants are stocked across our three stores. Message the nearest store and we will check your size first.</p>
-              <a href="" class="btn btn--dark" data-wa data-wa-cat="trousers" target="_blank" rel="noopener">Ask about trousers</a>
-            </div>
-          </article>
-        </div>
+      <div class="hero__image" aria-hidden="true">
+        <img id="hero-img" src="./img/hero.webp" alt="Model wearing western menswear from our stores" width="800" height="1000" fetchpriority="high" loading="eager" decoding="async">
+        <div id="hero-img-fallback" class="hero__image-fallback hidden">Store photo (4:5)</div>
       </div>
     </section>
 
-    <section class="section container" aria-labelledby="categories-title">
-      <div class="section-head" data-reveal>
-        <p class="eyebrow">Full Range</p>
-        <h2 id="categories-title">Browse by category</h2>
-        <hr class="rule-gold" aria-hidden="true">
-      </div>
-      <div id="category-list" role="list"></div>
-    </section>
-
-    <section class="looks section" id="looks" aria-labelledby="looks-title">
-      <div class="container">
-        <div class="section-head" data-reveal>
-          <p class="eyebrow">The Edit</p>
-          <h2 id="looks-title">Style inspiration</h2>
-          <hr class="rule-gold" aria-hidden="true">
-          <p>Editorial imagery for inspiration. Ask your selected store about current products, colours and sizes.</p>
-        </div>
-        <div class="looks__grid">
-          <figure class="look-item" role="listitem" data-reveal>
-            <div class="look-item__image"><img src="https://images.unsplash.com/photo-1602810378262-5221f90f4ce5?w=800&h=1000&fit=crop&q=80" alt="Model in a formal shirt and suit" width="800" height="1000" loading="lazy" decoding="async"></div>
-            <figcaption class="look-item__caption">Shirts<span>Formal and casual shirts in store</span></figcaption>
-          </figure>
-          <figure class="look-item" role="listitem" data-reveal style="--d:100ms">
-            <div class="look-item__image"><img src="https://images.unsplash.com/photo-1552374196-1ab2a1c593e8?w=800&h=1000&fit=crop&q=80" alt="Model wearing light coloured trousers" width="800" height="1000" loading="lazy" decoding="async"></div>
-            <figcaption class="look-item__caption">Pants and Trousers<span>Chinos, slim fit and cotton pants</span></figcaption>
-          </figure>
-          <figure class="look-item" role="listitem" data-reveal style="--d:200ms">
-            <div class="look-item__image"><img src="https://images.unsplash.com/photo-1576995853123-5a10305d93c0?w=800&h=1000&fit=crop&q=80" alt="Denim jeans hanging in store" width="800" height="1000" loading="lazy" decoding="async"></div>
-            <figcaption class="look-item__caption">Denim and Jeans<span>Skinny, straight, distressed and jackets</span></figcaption>
-          </figure>
-          <figure class="look-item" role="listitem" data-reveal>
-            <div class="look-item__image"><img src="https://images.unsplash.com/photo-1486218119243-13883505764c?w=800&h=1000&fit=crop&q=80" alt="Man jogging outdoors wearing shorts" width="800" height="1000" loading="lazy" decoding="async"></div>
-            <figcaption class="look-item__caption">Shorts<span>Denim, cotton, cargo and beach shorts</span></figcaption>
-          </figure>
-          <figure class="look-item" role="listitem" data-reveal style="--d:100ms">
-            <div class="look-item__image"><img src="https://images.unsplash.com/photo-1488161628813-04466f872be2?w=800&h=1000&fit=crop&q=80" alt="Model wearing a cap and casual outfit" width="800" height="1000" loading="lazy" decoding="async"></div>
-            <figcaption class="look-item__caption">Accessories<span>Caps, wallets, perfumes and socks</span></figcaption>
-          </figure>
-          <figure class="look-item" role="listitem" data-reveal style="--d:200ms">
-            <div class="look-item__image"><img src="https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=800&h=1000&fit=crop&q=80" alt="Sneakers" width="800" height="1000" loading="lazy" decoding="async"></div>
-            <figcaption class="look-item__caption">Footwear<span>Sneakers, loafers, sandals and more</span></figcaption>
-          </figure>
-        </div>
+    <!-- CATEGORY INDEX -->
+    <section class="category-index container section" aria-labelledby="categories-title">
+      <h2 id="categories-title">Browse by category</h2>
+      <div class="category-index__list" id="category-list" role="list">
+        <!-- Populated by JS -->
       </div>
     </section>
 
-    <section class="stores section" id="stores" aria-labelledby="stores-title">
-      <div class="container">
-        <div class="section-head" data-reveal>
-          <p class="eyebrow" style="color:var(--gold)">Visit Us</p>
-          <h2 id="stores-title">Visit a store</h2>
-          <hr class="rule-gold" aria-hidden="true">
-          <p>Three stores across Kanyakumari district. Message us before you travel and we will keep your size ready to try.</p>
-        </div>
-        <div id="stores-list" role="list"></div>
+    <!-- LOOKS -->
+    <section class="looks container section" aria-labelledby="looks-title" id="looks-section">
+      <h2 id="looks-title">Latest looks from our stores</h2>
+      <div class="looks__grid" role="list">
+        <figure class="look-item" role="listitem">
+          <div class="look-item__image"><img src="./img/look-01.webp" alt="Model in a formal shirt and suit" width="800" height="1000" loading="lazy" decoding="async"></div>
+          <figcaption class="look-item__caption">Shirts</figcaption>
+        </figure>
+        <figure class="look-item" role="listitem">
+          <div class="look-item__image"><img src="./img/look-02.webp" alt="Model wearing light coloured trousers" width="800" height="1000" loading="lazy" decoding="async"></div>
+          <figcaption class="look-item__caption">Pants and Trousers</figcaption>
+        </figure>
+        <figure class="look-item" role="listitem">
+          <div class="look-item__image"><img src="./img/look-03.webp" alt="Denim jeans hanging in store" width="800" height="1000" loading="lazy" decoding="async"></div>
+          <figcaption class="look-item__caption">Denim and Jeans</figcaption>
+        </figure>
+        <figure class="look-item" role="listitem">
+          <div class="look-item__image"><img src="./img/look-04.webp" alt="Man jogging outdoors wearing shorts" width="800" height="1000" loading="lazy" decoding="async"></div>
+          <figcaption class="look-item__caption">Shorts</figcaption>
+        </figure>
+        <figure class="look-item" role="listitem">
+          <div class="look-item__image"><img src="./img/look-05.webp" alt="Model wearing a cap and casual outfit" width="800" height="1000" loading="lazy" decoding="async"></div>
+          <figcaption class="look-item__caption">Accessories</figcaption>
+        </figure>
+        <figure class="look-item" role="listitem">
+          <div class="look-item__image"><img src="./img/look-06.webp" alt="Sneakers" width="800" height="1000" loading="lazy" decoding="async"></div>
+          <figcaption class="look-item__caption">Footwear</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- STORES -->
+    <section class="stores container section" aria-labelledby="stores-title">
+      <h2 id="stores-title">Visit a store</h2>
+      <div class="stores__list" id="stores-list" role="list">
+        <!-- Populated by JS -->
       </div>
     </section>
   </main>
 
+  <!-- FOOTER -->
   <footer class="footer" role="contentinfo">
-    <div class="container">
-      <div class="footer__grid">
-        <div>
-          <p class="footer__brand-name">Teenage Casuals</p>
-          <p class="footer__tagline">Mens Wear · Western Dresses · Accessories, from three stores in Kanyakumari district.</p>
-          <a class="footer__social" href="https://www.instagram.com/teenage_74/" target="_blank" rel="noopener" aria-label="Teenage Casuals on Instagram">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.9.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9-.1-1.3-.1-1.6-.1-4.8s0-3.6.1-4.8C2.4 4 4 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 3.6a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zm0 10.2a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z"/></svg>
-            Instagram
-          </a>
-        </div>
-        <nav aria-label="Footer">
-          <h3>Navigate</h3>
-          <div class="footer__links">
-            <a href="#categories">Categories</a>
-            <a href="#looks">Latest looks</a>
-            <a href="#stores">Visit a store</a>
-            <a href="#main">Back to top</a>
-          </div>
-        </nav>
-        <div>
-          <h3>Stores</h3>
-          <div class="footer__links">
-            <span>Nagercoil</span>
-            <span>Cherupaloor, Kulasekaram</span>
-            <span>Kalluthotti, Marthandam</span>
-          </div>
-        </div>
-        <div>
-          <h3>Contact</h3>
-          <div class="footer__links">
-            <a href="" data-wa data-wa-cat="check size" target="_blank" rel="noopener">Message on WhatsApp</a>
-            <a href="tel:+919003922660">Call Nagercoil</a>
-            <a href="tel:+916385682661">Call Cherupaloor</a>
-            <a href="tel:+916382602660">Call Kalluthotti</a>
-          </div>
-        </div>
-      </div>
-      <div class="footer__base">
-        <span>© 2026 Teenage Casuals. Marthandam, Kulasekaram, Nagercoil.</span>
-        <span>Concept redesign by <a href="https://www.instagram.com/designdeck90/" target="_blank" rel="noopener">Design Deck</a></span>
-      </div>
+    <div class="container footer__inner">
+      <p class="footer__copyright">&copy; 2026 Teenage Casuals. Marthandam, Kulasekaram, Nagercoil.</p>
+      <p class="footer__credit">Concept redesign by <a href="https://www.instagram.com/designdeck90/" id="footer-instagram" target="_blank" rel="noopener">Design Deck</a></p>
     </div>
   </footer>
 
-  <a class="wa-float" href="" data-wa data-wa-cat="check size" target="_blank" rel="noopener" aria-label="Chat with the selected store on WhatsApp">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.5.3.2.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.4z"/></svg>
-  </a>
-
   <script>
-    /* ================= STORE DATA ================= */
+    // ==========================================================================
+    // STORE DATA — single source of truth
+    // ==========================================================================
     const STORES = {
       nagercoil: {
-        id: 'nagercoil', name: 'Nagercoil',
+        id: 'nagercoil',
+        name: 'Nagercoil',
         address: 'Opposite to Anna Stadium, Nagercoil',
-        phone: '919003922660', phoneDisplay: '+91 90039 22660',
-        mapsQuery: 'Teenage Casuals Nagercoil, Opposite to Anna Stadium, Nagercoil, Tamil Nadu'
+        phone: '919003922660',
+        phoneDisplay: '+91 90039 22660',
+        mapsQuery: 'Teenage Casuals Nagercoil, Opposite to Anna Stadium, Nagercoil, Tamil Nadu',
+        instagram: 'https://www.instagram.com/designdeck90/'
       },
       cherupaloor: {
-        id: 'cherupaloor', name: 'Cherupaloor',
+        id: 'cherupaloor',
+        name: 'Cherupaloor',
         address: 'Cherupaloor, Kulasekaram',
-        phone: '916385682661', phoneDisplay: '+91 63856 82661',
-        mapsUrl: 'https://maps.app.goo.gl/XyRZDQjqSpCtSwEq9',
-        mapsQuery: 'Cherupaloor, Kulasekaram, Tamil Nadu, India'
+        phone: '916385682661',
+        phoneDisplay: '+91 63856 82661',
+        mapsQuery: 'Teenage Casuals Cherupaloor, Cherupaloor Kulasekaram, Tamil Nadu',
+        instagram: 'https://www.instagram.com/designdeck90/'
       },
       kalluthotti: {
-        id: 'kalluthotti', name: 'Kalluthotti Marthandam',
+        id: 'kalluthotti',
+        name: 'Kalluthotti Marthandam',
         address: 'Kalluthotti, Marthandam',
-        phone: '916382602660', phoneDisplay: '+91 63826 02660',
-        mapsQuery: 'Teenage Casuals Kalluthotti, Kalluthotti Marthandam, Tamil Nadu'
+        phone: '916382602660',
+        phoneDisplay: '+91 63826 02660',
+        mapsQuery: 'Teenage Casuals Kalluthotti, Kalluthotti Marthandam, Tamil Nadu',
+        instagram: 'https://www.instagram.com/designdeck90/'
       }
     };
+
     const STORE_ORDER = ['nagercoil', 'cherupaloor', 'kalluthotti'];
 
-    /* WhatsApp template — edit this one function to change every message */
+    // WhatsApp message template — change this one string to edit all messages
     function waMessage(storeName, category) {
       let msg = 'Hi Teenage Casuals (' + storeName + '). I saw your website.';
       if (category === 'check size') msg += ' I want to check my size.';
       else if (category) msg += ' Is a ' + category + ' available?';
       return msg;
     }
-    function buildWhatsAppUrl(store, category) {
-      return 'https://wa.me/' + store.phone + '?text=' + encodeURIComponent(waMessage(store.name, category));
-    }
-    function buildMapsUrl(store) {
-      // Use the verified branch link when one is explicitly configured.
-      if (store.mapsUrl) return store.mapsUrl;
-      return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(store.mapsQuery);
-    }
-    function buildCallUrl(store) { return 'tel:+' + store.phone; }
-    function getStore(id) { return STORES[id] || STORES.nagercoil; }
 
-    const CATEGORIES = [
-      {
-        name: 'Shirts', tile: 'shirts.webp', imageAlt: 'Menswear model in a colourful short-sleeve shirt',
-        image: 'https://images.unsplash.com/photo-1654991696384-d713d6f41487?auto=format&fit=crop&crop=entropy&w=600&h=600&q=82',
-        objectPosition: 'center 28%', sub: 'Formal, casual, check and printed',
-        subtypes: 'Formal Shirts, Casual Shirts, Check Shirts, Printed Shirts'
-      },
-      {
-        name: 'Pants and Trousers', tile: 'pants.webp', imageAlt: 'Menswear styling with tailored trousers and a belt',
-        image: 'https://images.unsplash.com/photo-1627520675050-0cea40027ff5?auto=format&fit=crop&crop=entropy&w=600&h=600&q=82',
-        objectPosition: 'center 55%', sub: 'Chinos and cotton pants',
-        subtypes: 'Formal Trousers, Chinos, Slim Fit Pants, Cotton Pants'
-      },
-      {
-        name: 'Denim and Jeans', tile: 'denim.webp', imageAlt: 'Close-up of dark denim jeans',
-        image: 'https://images.unsplash.com/photo-1563941962438-7f434920f2b9?auto=format&fit=crop&w=600&h=600&q=82',
-        objectPosition: 'center 52%', sub: 'Skinny to distressed fits',
-        subtypes: 'Skinny Fit, Straight Fit, Distressed Jeans, Denim Jackets'
-      },
-      {
-        name: 'Shorts', tile: 'shorts.webp', imageAlt: 'Casual menswear look with a T-shirt and shorts',
-        image: 'https://images.unsplash.com/photo-1555295097-704fb87a85dc?auto=format&fit=crop&crop=entropy&w=600&h=600&q=82',
-        objectPosition: 'center 45%', sub: 'Denim, cotton and cargo',
-        subtypes: 'Denim Shorts, Cotton Shorts, Cargo Shorts, Beach Shorts'
-      },
-      {
-        name: 'Track Pants', tile: 'track.webp', imageAlt: 'Man wearing black and white track pants',
-        image: 'https://images.unsplash.com/photo-1604088122238-48cac512c0d7?auto=format&fit=crop&crop=entropy&w=600&h=600&q=82',
-        objectPosition: 'center 45%', sub: 'Joggers and active wear',
-        subtypes: 'Joggers, Sweatpants, Active Track Pants, Pajama Pants'
-      },
-      {
-        name: 'Belts', tile: 'belts.webp', imageAlt: 'Menswear accessories including leather belts and shoes',
-        image: 'https://images.unsplash.com/photo-1689940443566-250280f9cb2d?auto=format&fit=crop&w=600&h=600&q=82',
-        objectPosition: 'center 52%', sub: 'Leather and reversible',
-        subtypes: 'Leather Belts, Formal Belts, Casual Belts, Reversible Belts'
-      },
-      {
-        name: 'Accessories', tile: 'accessories.webp', imageAlt: 'Wallet and wristwatch menswear accessories',
-        image: 'https://images.unsplash.com/photo-1637169797848-12431f1d355c?auto=format&fit=crop&w=600&h=600&q=82',
-        objectPosition: 'center 52%', sub: 'Wallets, perfumes, caps',
-        subtypes: 'Wallets, Perfumes, Socks, Caps and Hats'
-      },
-      {
-        name: 'Footwear', tile: 'footwear.webp', imageAlt: 'Pair of black and white sneakers with blue accents',
-        image: 'https://images.unsplash.com/photo-1640000013087-842012285d30?auto=format&fit=crop&w=600&h=600&q=82',
-        objectPosition: 'center 55%', sub: 'Sneakers to sandals',
-        subtypes: 'Formal Shoes, Sneakers, Loafers, Sandals and Flip-flops'
-      },
-      {
-        name: 'Inner Wear', tile: 'inner.webp', imageAlt: 'Menswear model in a white V-neck undershirt',
-        image: 'https://images.unsplash.com/photo-1609228580419-d401542c69a4?auto=format&fit=crop&crop=faces&w=600&h=600&q=82',
-        objectPosition: 'center 42%', sub: 'Everyday essentials',
-        subtypes: 'Vests, Trunks, Briefs, Thermal Wear'
+    function buildWhatsAppUrl(store, category) {
+      const msg = encodeURIComponent(waMessage(store.name, category));
+      return 'https://wa.me/' + store.phone + '?text=' + msg;
+    }
+
+    function buildMapsUrl(store) {
+      if (store.id === 'cherupaloor') {
+        return 'https://maps.app.goo.gl/XyRZDQjqSpCtSwEq9';
       }
+      const query = encodeURIComponent(store.mapsQuery);
+      return 'https://www.google.com/maps/search/?api=1&query=' + query;
+    }
+
+    function buildCallUrl(store) {
+      return 'tel:+' + store.phone;
+    }
+
+    // Categories data
+    const CATEGORIES = [
+      { key: 'shirts', name: 'Shirts', subtypes: 'Formal Shirts, Casual Shirts, Check Shirts, Printed Shirts' },
+      { key: 'pants-trousers', name: 'Pants and Trousers', subtypes: 'Formal Trousers, Chinos, Slim Fit Pants, Cotton Pants' },
+      { key: 'denim-jeans', name: 'Denim and Jeans', subtypes: 'Skinny Fit, Straight Fit, Distressed Jeans, Denim Jackets' },
+      { key: 'shorts', name: 'Shorts', subtypes: 'Denim Shorts, Cotton Shorts, Cargo Shorts, Beach Shorts' },
+      { key: 'track-pants', name: 'Track Pants', subtypes: 'Joggers, Sweatpants, Active Track Pants, Pajama Pants' },
+      { key: 'belts', name: 'Belts', subtypes: 'Leather Belts, Formal Belts, Casual Belts, Reversible Belts' },
+      { key: 'accessories', name: 'Accessories', subtypes: 'Wallets, Perfumes, Socks, Caps and Hats' },
+      { key: 'footwear', name: 'Footwear', subtypes: 'Formal Shoes, Sneakers, Loafers, Sandals and Flip-flops' },
+      { key: 'inner-wear', name: 'Inner Wear', subtypes: 'Vests, Trunks, Briefs, Thermal Wear' }
     ];
 
+    // ==========================================================================
+    // STATE
+    // ==========================================================================
     let currentStoreId = 'nagercoil';
 
+    // ==========================================================================
+    // HELPERS
+    // ==========================================================================
+    function getStore(id) { return STORES[id] || STORES.nagercoil; }
+
+    // ==========================================================================
+    // PERSISTENCE — localStorage (try/catch) + URL param support
+    // ==========================================================================
     function loadStoredChoice() {
-      const param = new URLSearchParams(window.location.search).get('store');
-      if (param && STORES[param]) return param;
       try {
         const stored = localStorage.getItem('tc-store');
         if (stored && STORES[stored]) return stored;
       } catch (_) {}
+      const params = new URLSearchParams(window.location.search);
+      const param = params.get('store');
+      if (param && STORES[param]) return param;
       return 'nagercoil';
     }
+
     function saveChoice(id) {
       try { localStorage.setItem('tc-store', id); } catch (_) {}
       const url = new URL(window.location.href);
@@ -847,125 +709,106 @@
       window.history.replaceState({}, '', url);
     }
 
+    // ==========================================================================
+    // RENDER — update all links for current store
+    // ==========================================================================
     function renderAll() {
       const store = getStore(currentStoreId);
-      document.querySelectorAll('a[data-wa]').forEach(a => { a.href = buildWhatsAppUrl(store, a.dataset.waCat || ''); });
-      document.querySelectorAll('a[data-maps]').forEach(a => { a.href = buildMapsUrl(store); });
-      document.querySelectorAll('input[name="store"]').forEach(input => { input.checked = input.value === currentStoreId; });
+
+      // WhatsApp links
+      document.querySelectorAll('a[data-wa]').forEach(a => {
+        const cat = a.dataset.waCat || '';
+        a.href = buildWhatsAppUrl(store, cat);
+      });
+
+      // Maps links
+      document.querySelectorAll('a[data-maps]').forEach(a => {
+        a.href = buildMapsUrl(store);
+      });
+
+      // Call links
+      document.querySelectorAll('a[data-call]').forEach(a => {
+        a.href = buildCallUrl(store);
+      });
+
+      // Footer Instagram (per-branch)
+      const ig = document.getElementById('footer-instagram');
+      if (ig) ig.href = store.instagram;
+
+      // Radio selection
+      document.querySelectorAll('input[name="store"]').forEach(input => {
+        input.checked = input.value === currentStoreId;
+      });
     }
-    function renderTiles() {
-      const row = document.getElementById('tiles-row');
-      if (!row) return;
-      row.innerHTML = CATEGORIES.map((cat, i) => `
-        <a class="tile" href="" data-wa data-wa-cat="${cat.name.toLowerCase()}" target="_blank" rel="noopener" role="listitem" data-reveal style="--d:${(i % 5) * 70}ms" aria-label="Ask about ${cat.name.toLowerCase()} on WhatsApp">
-          <span class="tile__img"><img src="${cat.image}" alt="${cat.imageAlt}" width="600" height="600" style="object-position:${cat.objectPosition || 'center'}" loading="lazy" decoding="async"></span>
-          <span class="tile__label">${cat.name}</span>
-          <span class="tile__sub">${cat.sub}</span>
-        </a>`).join('');
-    }
-    function renderCategories() {
+
+    // ==========================================================================
+    // INITIAL RENDER — categories, stores, looks, hero image
+    // ==========================================================================
+    function initCategories() {
       const list = document.getElementById('category-list');
       if (!list) return;
       list.innerHTML = CATEGORIES.map(cat => `
-        <article class="category-item" role="listitem" data-reveal>
+        <article class="category-item" role="listitem">
           <h3 class="category-item__name">${cat.name}</h3>
           <p class="category-item__subtypes">${cat.subtypes}</p>
-          <a href="" class="btn btn--text category-item__btn" data-wa data-wa-cat="${cat.name.toLowerCase()}" target="_blank" rel="noopener"><span>Ask about ${cat.name.toLowerCase()}</span></a>
-        </article>`).join('');
+          <a href="" class="btn btn--text category-item__btn" data-wa data-wa-cat="${cat.name}" target="_blank" rel="noopener">Ask about ${cat.name.toLowerCase()}</a>
+        </article>
+      `).join('');
     }
-    function renderStores() {
+
+    function initStores() {
       const list = document.getElementById('stores-list');
       if (!list) return;
-      list.innerHTML = STORE_ORDER.map((id, i) => {
+      list.innerHTML = STORE_ORDER.map(id => {
         const s = getStore(id);
         return `
-        <article class="store-entry" role="listitem" data-reveal style="--d:${i * 90}ms">
-          <p class="store-entry__name">${s.name}</p>
-          <p class="store-entry__address">${s.address}</p>
-          <p class="store-entry__phone mono" data-mono>${s.phoneDisplay}</p>
-          <div class="store-entry__actions">
-            <a href="${buildCallUrl(s)}" class="btn btn--gold-light">Call</a>
-            <a href="${buildWhatsAppUrl(s, 'check size')}" class="btn btn--light" target="_blank" rel="noopener">WhatsApp</a>
-            <a href="${buildMapsUrl(s)}" class="btn btn--light" target="_blank" rel="noopener">Directions</a>
-          </div>
-        </article>`;
+          <article class="store-entry" role="listitem">
+            <p class="store-entry__name">${s.name}</p>
+            <p class="store-entry__address">${s.address}</p>
+            <p class="store-entry__phone mono" data-mono>${s.phoneDisplay}</p>
+            <div class="store-entry__actions">
+              <a href="" class="btn btn--primary" data-call>Call</a>
+              <a href="" class="btn btn--primary" data-wa target="_blank" rel="noopener">WhatsApp</a>
+              <a href="" class="btn btn--secondary" data-maps target="_blank" rel="noopener">Directions</a>
+            </div>
+          </article>
+        `;
       }).join('');
     }
 
-    (function heroFallback() {
+    // Hero image: show the flat fallback block only if the photo fails to load
+    function initHeroImage() {
       const img = document.getElementById('hero-img');
-      const fb = document.getElementById('hero-img-fallback');
-      if (!img || !fb) return;
-      const show = () => { img.classList.add('hidden'); fb.classList.remove('hidden'); };
-      if (img.complete && img.naturalWidth === 0) show();
-      img.addEventListener('error', show);
-    })();
+      const fallback = document.getElementById('hero-img-fallback');
+      if (!img || !fallback) return;
+      if (img.complete && img.naturalWidth > 0) return;
+      img.addEventListener('error', () => { img.style.display = 'none'; fallback.classList.remove('hidden'); });
+    }
 
-    document.querySelectorAll('input[name="store"]').forEach(input => {
-      input.addEventListener('change', e => {
-        if (e.target.checked) { currentStoreId = e.target.value; saveChoice(currentStoreId); renderAll(); }
+    // ==========================================================================
+    // EVENTS
+    // ==========================================================================
+    function bindEvents() {
+      document.querySelectorAll('input[name="store"]').forEach(input => {
+        input.addEventListener('change', e => {
+          if (e.target.checked) {
+            currentStoreId = e.target.value;
+            saveChoice(currentStoreId);
+            renderAll();
+          }
+        });
       });
-    });
+    }
 
-    /* ================= BOOT ================= */
+    // ==========================================================================
+    // BOOT
+    // ==========================================================================
     currentStoreId = loadStoredChoice();
-    renderTiles();
-    document.querySelectorAll('.tile__img img').forEach(img => {
-      img.addEventListener('error', () => {
-        const frame = img.closest('.tile__img');
-        if (frame) frame.classList.add('is-broken');
-        img.remove();
-      }, { once: true });
-    });
-    renderCategories();
-    renderStores();
+    initCategories();
+    initStores();
+    initHeroImage();
+    bindEvents();
     renderAll();
-
-    /* ================= MOTION (device-aware, bound after render) ================= */
-    (function initMotion() {
-      const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-      /* Reveal-on-scroll: distance/duration come from CSS and differ per device */
-      const revealEls = document.querySelectorAll('[data-reveal]');
-      if (reduced || !('IntersectionObserver' in window)) {
-        revealEls.forEach(el => el.classList.add('is-in'));
-      } else {
-        const io = new IntersectionObserver(entries => {
-          entries.forEach(entry => {
-            if (entry.isIntersecting) { entry.target.classList.add('is-in'); io.unobserve(entry.target); }
-          });
-        }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
-        revealEls.forEach(el => io.observe(el));
-      }
-
-      /* Header shadow */
-      const header = document.getElementById('site-header');
-      const onScrollHeader = () => { if (header) header.classList.toggle('is-scrolled', window.scrollY > 8); };
-      window.addEventListener('scroll', onScrollHeader, { passive: true });
-      onScrollHeader();
-
-      /* Desktop-only hero parallax: fine pointer + wide screen + motion allowed.
-         Phones/tablets get a still hero — lighter and calmer. */
-      const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
-      const desktop = window.matchMedia('(min-width: 768px)').matches;
-      const heroImg = document.getElementById('hero-img');
-      if (!reduced && finePointer && desktop && heroImg) {
-        let ticking = false;
-        const update = () => {
-          const rect = heroImg.parentElement.getBoundingClientRect();
-          const middle = window.innerHeight / 2;
-          const progress = (middle - rect.top - rect.height / 2) / rect.height;
-          const shift = Math.max(-1, Math.min(1, progress)) * -26;
-          heroImg.style.transform = 'translateY(' + shift.toFixed(1) + 'px)';
-          ticking = false;
-        };
-        window.addEventListener('scroll', () => {
-          if (!ticking) { ticking = true; requestAnimationFrame(update); }
-        }, { passive: true });
-        window.addEventListener('resize', update);
-        update();
-      }
-    })();
   </script>
 </body>
 </html>
