@@ -439,6 +439,20 @@
     .tile__img.is-broken { display: grid; place-items: center; }
     .tile__img.is-broken::after { content: "TC"; color: var(--gold-ink); font: 600 24px "Cormorant Garamond", Georgia, serif; }
     .split__media, .look-item__image { position: relative; }
+    .split__media.is-broken::after, .look-item__image.is-broken::after {
+      content: attr(data-fallback);
+      position: absolute;
+      inset: 0;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      background: var(--paper-3);
+      color: var(--gold-ink);
+      font: 600 18px "Cormorant Garamond", Georgia, serif;
+      letter-spacing: .08em;
+      text-align: center;
+      text-transform: uppercase;
+    }
     .split__media img, .look-item__image img { width: 100%; height: 100%; object-fit: cover; }
     #stores-list {
       display: grid;
@@ -453,6 +467,7 @@
       min-width: 0;
     }
     .store-entry__actions .btn { flex: 1 1 auto; }
+    .looks__grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
     .footer__grid { align-items: start; }
     .footer__links a, .footer__links span { overflow-wrap: anywhere; }
     .wa-float { width: 58px; height: 58px; }
@@ -573,7 +588,7 @@
     </section>
 
     <figure class="hero__media" id="hero-media" data-reveal style="--d:200ms">
-      <img id="hero-img" src="https://images.unsplash.com/photo-1604088122238-48cac512c0d7?w=1600&h=900&fit=crop&q=80" alt="Man wearing black and white track pants" width="1600" height="900" fetchpriority="high" loading="eager" decoding="async">
+      <img id="hero-img" src="./img/hero-wide.webp" alt="Editorial menswear look in a dark casual jacket" width="1600" height="900" fetchpriority="high" loading="eager" decoding="async">
       <div class="hero__media-fallback hidden" id="hero-img-fallback">Store photo</div>
     </figure>
 
@@ -599,7 +614,7 @@
         <div class="split__grid">
           <article class="split__card" data-reveal>
             <div class="split__media">
-              <img src="https://images.unsplash.com/photo-1654991696384-d713d6f41487?w=800&h=1000&fit=crop&q=80" alt="Editorial styling reference for a formal shirt" width="800" height="1000" loading="lazy" decoding="async">
+              <img src="./img/look-01.webp" data-fallback="Formal shirts" alt="Editorial styling reference for a formal shirt" width="800" height="1000" loading="lazy" decoding="async">
             </div>
             <div class="split__body">
               <h3>Formal shirts, ready in your size</h3>
@@ -609,7 +624,7 @@
           </article>
           <article class="split__card" data-reveal style="--d:120ms">
             <div class="split__media">
-              <img src="https://images.unsplash.com/photo-1627520675050-0cea40027ff5?w=800&h=1000&fit=crop&q=80" alt="Editorial styling reference for smart casual trousers" width="800" height="1000" loading="lazy" decoding="async">
+              <img src="./img/look-02.webp" data-fallback="Trousers and chinos" alt="Editorial styling reference for smart casual trousers" width="800" height="1000" loading="lazy" decoding="async">
             </div>
             <div class="split__body">
               <h3>Trousers for work and weekends</h3>
@@ -639,28 +654,20 @@
           <p>Editorial imagery for inspiration. Ask your selected store about current products, colours and sizes.</p>
         </div>
         <div class="looks__grid">
-          <figure class="look-item" role="listitem" data-reveal>
-            <div class="look-item__image"><img src="https://images.unsplash.com/photo-1602810378262-5221f90f4ce5?w=800&h=1000&fit=crop&q=80" alt="Model in a formal shirt and suit" width="800" height="1000" loading="lazy" decoding="async"></div>
-            <figcaption class="look-item__caption">Shirts<span>Formal and casual shirts in store</span></figcaption>
-          </figure>
-          <figure class="look-item" role="listitem" data-reveal style="--d:100ms">
-            <div class="look-item__image"><img src="https://images.unsplash.com/photo-1552374196-1ab2a1c593e8?w=800&h=1000&fit=crop&q=80" alt="Model wearing light coloured trousers" width="800" height="1000" loading="lazy" decoding="async"></div>
-            <figcaption class="look-item__caption">Pants and Trousers<span>Chinos, slim fit and cotton pants</span></figcaption>
-          </figure>
           <figure class="look-item" role="listitem" data-reveal style="--d:200ms">
-            <div class="look-item__image"><img src="https://images.unsplash.com/photo-1576995853123-5a10305d93c0?w=800&h=1000&fit=crop&q=80" alt="Denim jeans hanging in store" width="800" height="1000" loading="lazy" decoding="async"></div>
+            <div class="look-item__image"><img src="./img/look-03.webp" data-fallback="Denim and jeans" alt="Denim jeans hanging in store" width="800" height="1000" loading="lazy" decoding="async"></div>
             <figcaption class="look-item__caption">Denim and Jeans<span>Skinny, straight, distressed and jackets</span></figcaption>
           </figure>
           <figure class="look-item" role="listitem" data-reveal>
-            <div class="look-item__image"><img src="https://images.unsplash.com/photo-1486218119243-13883505764c?w=800&h=1000&fit=crop&q=80" alt="Man jogging outdoors wearing shorts" width="800" height="1000" loading="lazy" decoding="async"></div>
+            <div class="look-item__image"><img src="./img/look-04.webp" data-fallback="Shorts" alt="Man jogging outdoors wearing shorts" width="800" height="1000" loading="lazy" decoding="async"></div>
             <figcaption class="look-item__caption">Shorts<span>Denim, cotton, cargo and beach shorts</span></figcaption>
           </figure>
           <figure class="look-item" role="listitem" data-reveal style="--d:100ms">
-            <div class="look-item__image"><img src="https://images.unsplash.com/photo-1488161628813-04466f872be2?w=800&h=1000&fit=crop&q=80" alt="Model wearing a cap and casual outfit" width="800" height="1000" loading="lazy" decoding="async"></div>
+            <div class="look-item__image"><img src="./img/look-05.webp" data-fallback="Accessories" alt="Model wearing a cap and casual outfit" width="800" height="1000" loading="lazy" decoding="async"></div>
             <figcaption class="look-item__caption">Accessories<span>Caps, wallets, perfumes and socks</span></figcaption>
           </figure>
           <figure class="look-item" role="listitem" data-reveal style="--d:200ms">
-            <div class="look-item__image"><img src="https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=800&h=1000&fit=crop&q=80" alt="Sneakers" width="800" height="1000" loading="lazy" decoding="async"></div>
+            <div class="look-item__image"><img src="./img/look-06.webp" data-fallback="Footwear" alt="Sneakers" width="800" height="1000" loading="lazy" decoding="async"></div>
             <figcaption class="look-item__caption">Footwear<span>Sneakers, loafers, sandals and more</span></figcaption>
           </figure>
         </div>
@@ -743,8 +750,7 @@
         address: 'Cherupaloor, Kulasekaram',
         phone: '916385682661', phoneDisplay: '+91 63856 82661',
         mapsUrl: 'https://maps.app.goo.gl/XyRZDQjqSpCtSwEq9',
-        openMapsUrl: 'https://maps.app.goo.gl/a22BoqmZWpSqkoTy9',
-        mapsQuery: 'Cherupaloor, Kulasekaram, Tamil Nadu, India'
+        mapsQuery: 'Teenage Casuals Cherupaloor, Cherupaloor Kulasekaram, Tamil Nadu'
       },
       kalluthotti: {
         id: 'kalluthotti', name: 'Kalluthotti Marthandam',
@@ -776,55 +782,46 @@
     const CATEGORIES = [
       {
         name: 'Shirts', tile: 'shirts.webp', imageAlt: 'Menswear model in a colourful short-sleeve shirt',
-        image: 'https://images.unsplash.com/photo-1654991696384-d713d6f41487?auto=format&fit=crop&crop=entropy&w=600&h=600&q=82',
         objectPosition: 'center 28%', sub: 'Formal, casual, check and printed',
         subtypes: 'Formal Shirts, Casual Shirts, Check Shirts, Printed Shirts'
       },
       {
         name: 'Pants and Trousers', tile: 'pants.webp', imageAlt: 'Menswear styling with tailored trousers and a belt',
-        image: 'https://images.unsplash.com/photo-1627520675050-0cea40027ff5?auto=format&fit=crop&crop=entropy&w=600&h=600&q=82',
         objectPosition: 'center 55%', sub: 'Chinos and cotton pants',
         subtypes: 'Formal Trousers, Chinos, Slim Fit Pants, Cotton Pants'
       },
       {
         name: 'Denim and Jeans', tile: 'denim.webp', imageAlt: 'Close-up of dark denim jeans',
-        image: 'https://images.unsplash.com/photo-1563941962438-7f434920f2b9?auto=format&fit=crop&w=600&h=600&q=82',
         objectPosition: 'center 52%', sub: 'Skinny to distressed fits',
         subtypes: 'Skinny Fit, Straight Fit, Distressed Jeans, Denim Jackets'
       },
       {
         name: 'Shorts', tile: 'shorts.webp', imageAlt: 'Casual menswear look with a T-shirt and shorts',
-        image: 'https://images.unsplash.com/photo-1555295097-704fb87a85dc?auto=format&fit=crop&crop=entropy&w=600&h=600&q=82',
         objectPosition: 'center 45%', sub: 'Denim, cotton and cargo',
         subtypes: 'Denim Shorts, Cotton Shorts, Cargo Shorts, Beach Shorts'
       },
       {
         name: 'Track Pants', tile: 'track.webp', imageAlt: 'Man wearing black and white track pants',
-        image: 'https://images.unsplash.com/photo-1604088122238-48cac512c0d7?auto=format&fit=crop&crop=entropy&w=600&h=600&q=82',
         objectPosition: 'center 45%', sub: 'Joggers and active wear',
         subtypes: 'Joggers, Sweatpants, Active Track Pants, Pajama Pants'
       },
       {
         name: 'Belts', tile: 'belts.webp', imageAlt: 'Menswear accessories including leather belts and shoes',
-        image: 'https://images.unsplash.com/photo-1689940443566-250280f9cb2d?auto=format&fit=crop&w=600&h=600&q=82',
         objectPosition: 'center 52%', sub: 'Leather and reversible',
         subtypes: 'Leather Belts, Formal Belts, Casual Belts, Reversible Belts'
       },
       {
         name: 'Accessories', tile: 'accessories.webp', imageAlt: 'Wallet and wristwatch menswear accessories',
-        image: 'https://images.unsplash.com/photo-1637169797848-12431f1d355c?auto=format&fit=crop&w=600&h=600&q=82',
         objectPosition: 'center 52%', sub: 'Wallets, perfumes, caps',
         subtypes: 'Wallets, Perfumes, Socks, Caps and Hats'
       },
       {
         name: 'Footwear', tile: 'footwear.webp', imageAlt: 'Pair of black and white sneakers with blue accents',
-        image: 'https://images.unsplash.com/photo-1640000013087-842012285d30?auto=format&fit=crop&w=600&h=600&q=82',
         objectPosition: 'center 55%', sub: 'Sneakers to sandals',
         subtypes: 'Formal Shoes, Sneakers, Loafers, Sandals and Flip-flops'
       },
       {
         name: 'Inner Wear', tile: 'inner.webp', imageAlt: 'Menswear model in a white V-neck undershirt',
-        image: 'https://images.unsplash.com/photo-1609228580419-d401542c69a4?auto=format&fit=crop&crop=faces&w=600&h=600&q=82',
         objectPosition: 'center 42%', sub: 'Everyday essentials',
         subtypes: 'Vests, Trunks, Briefs, Thermal Wear'
       }
@@ -851,7 +848,7 @@
     function renderAll() {
       const store = getStore(currentStoreId);
       document.querySelectorAll('a[data-wa]').forEach(a => { a.href = buildWhatsAppUrl(store, a.dataset.waCat || ''); });
-      document.querySelectorAll('a[data-maps]').forEach(a => { a.href = store.openMapsUrl || buildMapsUrl(store); });
+      document.querySelectorAll('a[data-maps]').forEach(a => { a.href = buildMapsUrl(store); });
       document.querySelectorAll('input[name="store"]').forEach(input => { input.checked = input.value === currentStoreId; });
     }
     function renderTiles() {
@@ -859,7 +856,7 @@
       if (!row) return;
       row.innerHTML = CATEGORIES.map((cat, i) => `
         <a class="tile" href="" data-wa data-wa-cat="${cat.name.toLowerCase()}" target="_blank" rel="noopener" role="listitem" data-reveal style="--d:${(i % 5) * 70}ms" aria-label="Ask about ${cat.name.toLowerCase()} on WhatsApp">
-          <span class="tile__img"><img src="${cat.image}" alt="${cat.imageAlt}" width="600" height="600" style="object-position:${cat.objectPosition || 'center'}" loading="lazy" decoding="async"></span>
+          <span class="tile__img"><img src="./img/tiles/${cat.tile}" alt="${cat.imageAlt}" width="600" height="600" style="object-position:${cat.objectPosition || 'center'}" loading="lazy" decoding="async"></span>
           <span class="tile__label">${cat.name}</span>
           <span class="tile__sub">${cat.sub}</span>
         </a>`).join('');
@@ -915,6 +912,16 @@
       img.addEventListener('error', () => {
         const frame = img.closest('.tile__img');
         if (frame) frame.classList.add('is-broken');
+        img.remove();
+      }, { once: true });
+    });
+    document.querySelectorAll('.split__media img, .look-item__image img').forEach(img => {
+      img.addEventListener('error', () => {
+        const frame = img.parentElement;
+        if (frame) {
+          frame.classList.add('is-broken');
+          frame.dataset.fallback = img.dataset.fallback || img.alt || 'Teenage Casuals';
+        }
         img.remove();
       }, { once: true });
     });
